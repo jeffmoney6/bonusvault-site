@@ -135,7 +135,7 @@ CASINOS = [
   facts=[("Promo code","BONUSVAULT"),("Welcome offer","200% first deposit bonus"),("Wagering","40x"),("Minimum deposit","$10"),("Products","Casino, live casino, sportsbook"),("Licence","Curaçao (OGL/2024/1451/0918)"),("KYC","Level-based verification")],
   about=["Stake is one of the largest crypto casinos and sportsbooks in the world. It combines thousands of slots and live dealer tables with a full sportsbook covering football, tennis, basketball, esports and much more, all under one account.",
          "The site is built around crypto payments, with Bitcoin, Ethereum, USDT, Litecoin and many other coins supported for deposits and withdrawals. Stake operates under a Curaçao gaming licence."],
-  claim=["Click <b>Claim bonus</b> on this page – the code BONUSVAULT is added automatically.","Create your account. If the code field is empty, type <b>BONUSVAULT</b> in the code field. Forgot? You can still add it under Account › Settings › Offers within 24 hours of signing up.","Make your first deposit of at least $10 in crypto.","Ask Stake's live support to add the 200% welcome bonus and say whether you want the casino or sports version. Support may ask you to verify your identity first."],
+  claim=["Click <b>Claim bonus</b> on this page – the code BONUSVAULT is added automatically.","Create your account. If the code field is empty, type <b>BONUSVAULT</b> in the code field. Forgot? You can still add it under Account › Settings › Offers within 24 hours of signing up.","Make your first deposit of at least $10 in crypto.","Ask Stake's live support to add the 200% welcome bonus and say whether you want the casino or sports version. Support may ask you to verify your identity first. Already have an account? See <a href=\"/stake-promo-code-existing-users/\">what existing players can claim</a>."],
   bonus=["The welcome bonus doubles your first deposit with a 200% match. Before bonus funds can be withdrawn you need to meet a 40x wagering requirement. As an example, a $50 deposit gives $100 in bonus funds, and you would need to wager the bonus 40 times before cashing it out.",
          "Enter the code when you create your account, or add it under Account › Settings › Offers within 24 hours – after that it can no longer be added. The 200% match itself is added by Stake's live support after your first deposit. The exact maximum bonus can vary by region – the figure Stake confirms is the one that applies. See <a href=\"/where-to-enter-stake-promo-code/\">where to enter the Stake promo code</a> for step-by-step help."],
   pros=["Huge sportsbook and casino in one account","Supports 20+ cryptocurrencies","Large welcome match (200%)","Regular promotions and VIP rewards"],
@@ -146,6 +146,8 @@ CASINOS = [
        ("Can I add the Stake promo code after registering?","Yes, but only within 24 hours of creating your account: go to Account › Settings › Offers, enter BONUSVAULT and press Submit. After 24 hours the code can no longer be added."),
        ("What is the wagering requirement on the Stake bonus?","The welcome bonus comes with a 40x wagering requirement before bonus funds can be withdrawn."),
        ("Does Stake require KYC?","Stake uses level-based KYC. Basic play is possible with minimal details, but ID verification can be required for higher levels and larger withdrawals."),
+       ("Is there a Stake promo code for existing users?","Not for the welcome bonus – it's for new accounts only. Existing players can redeem bonus drop codes and get VIP rewards. See <a href=\"/stake-promo-code-existing-users/\">Stake codes for existing users</a>."),
+       ("How much is the Stake weekly bonus?","It depends on your wagering over the last 7 days and your VIP level, from Bronze. Estimate it with our <a href=\"/stake-weekly-bonus-calculator/\">Stake weekly bonus calculator</a>."),
        ("Is Stake available in my country?","Stake blocks players from many countries. Check the restricted territories list in Stake's terms before signing up.")],
  ),
  dict(
@@ -248,9 +250,9 @@ def page(c):
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{c["title"]}</title>
-<meta name="description" content="{html.escape(c["desc"])}">
-<meta property="og:title" content="{html.escape(c["title"])}">
-<meta property="og:description" content="{html.escape(c["desc"])}">
+<meta name="description" content="{html.escape(html.unescape(c["desc"]))}">
+<meta property="og:title" content="{html.escape(html.unescape(c["title"]))}">
+<meta property="og:description" content="{html.escape(html.unescape(c["desc"]))}">
 <meta property="og:type" content="article">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Courier+Prime:wght@700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">

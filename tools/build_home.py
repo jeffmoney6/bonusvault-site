@@ -75,7 +75,7 @@ _FAQ_HOME = [
 _BASE = "https://bonusvaultcodes.com/"
 HOME_SCHEMA = "".join('<script type="application/ld+json">' + json.dumps(s) + '</script>\n' for s in [
  {"@context":"https://schema.org","@type":"WebSite","@id":_BASE+"#website","name":"BonusVault","url":_BASE,"publisher":{"@id":_BASE+"#org"},"inLanguage":"en"},
- {"@context":"https://schema.org","@type":"Organization","@id":_BASE+"#org","name":"BonusVault","url":_BASE,"logo":_BASE+"assets/favicon.svg","email":"contact@bonusvaultcodes.com","description":"Independent comparison site for crypto casino and sportsbook bonus codes."},
+ {"@context":"https://schema.org","@type":"Organization","@id":_BASE+"#org","name":"BonusVault","url":_BASE,"logo":{"@type":"ImageObject","url":_BASE+"assets/logo.png","width":600,"height":600},"email":"contact@bonusvaultcodes.com","description":"Independent comparison site for crypto casino and sportsbook bonus codes."},
  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in _FAQ_HOME]},
 ])
 

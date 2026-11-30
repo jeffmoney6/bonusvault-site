@@ -1,6 +1,6 @@
 # Post-processing for every page: canonical, favicon, og tags, month, "Updated" date and sitemap.
 # lastmod per page only changes when the page's content changes (tracked in tools/lastmod.json).
-import glob, os, sys, json, hashlib, datetime, re
+import glob, os, sys, json, hashlib, datetime, re, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from site_config import MONTH
 
@@ -33,9 +33,15 @@ for f in sorted(glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True
         head_add.append(f'<meta property="og:image" content="{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="{alt}">')
         head_add.append(f'<meta property="og:site_name" content="BonusVault"><meta property="og:locale" content="en_US">')
         head_add.append(f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{img}"><meta name="twitter:image:alt" content="{alt}">')
+    if 'twitter:title' not in t:
+        mt = re.search(r'<meta property="og:title" content="([^"]*)"', t)
+        md = re.search(r'<meta property="og:description" content="([^"]*)"', t)
+        if mt: head_add.append(f'<meta name="twitter:title" content="{mt.group(1)}">')
+        if md: head_add.append(f'<meta name="twitter:description" content="{md.group(1)}">')
     if head_add:
         t = t.replace("</title>", "</title>\n" + "\n".join(head_add), 1)
     t = t.replace("{{MONTH}}", MONTH).replace("{MONTH}", MONTH).replace("{{UPDATED}}", "{UPDATED}")
+    t = re.sub(r'<script type="application/ld\+json" id="article-schema">.*?</script>\n?', "", t, flags=re.S)
     t = re.sub(r"<span>Updated [0-9][^<]*</span>", "<span>Updated {UPDATED}</span>", t)
     h = hashlib.sha256(t.encode()).hexdigest()
     rec = state.get(path)
@@ -43,6 +49,16 @@ for f in sorted(glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True
         rec = {"hash": h, "date": today}
         state[path] = rec
     t = t.replace("{UPDATED}", human(rec["date"]))
+    if path != "/":
+        mt = re.search(r'<meta property="og:title" content="([^"]*)"', t)
+        mi = re.search(r'<meta property="og:image" content="([^"]*)"', t)
+        headline = html.unescape(mt.group(1)) if mt else rel
+        art = {"@context":"https://schema.org","@type":"Article","headline":headline[:110],"dateModified":rec["date"],
+               "mainEntityOfPage":BASE+path,"inLanguage":"en",
+               "author":{"@type":"Organization","name":"BonusVault","url":BASE+"/about/"},
+               "publisher":{"@type":"Organization","name":"BonusVault","url":BASE+"/","logo":{"@type":"ImageObject","url":BASE+"/assets/logo.png","width":600,"height":600}}}
+        if mi: art["image"] = mi.group(1)
+        t = t.replace("</head>", '<script type="application/ld+json" id="article-schema">' + json.dumps(art) + "</script>\n</head>", 1)
     open(f, "w").write(t)
     urls.append((path, rec["date"]))
 
