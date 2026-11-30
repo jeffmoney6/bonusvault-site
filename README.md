@@ -10,7 +10,7 @@ English crypto casino bonus comparison site, hosted as a Cloudflare Worker with 
   - `build_reviews.py` – casino pages (`/stake/`, `/gamdom/`, …) + `assets/review.css`
   - `build_guides.py` (+ `new_guides.py`, `stake_pages.py`, `trust_pages.py`) – guides, comparisons, calculators, Stake long-tail pages, trust pages (About, How we rate, Affiliate disclosure, Privacy, Contact, Responsible gambling)
   - `site_config.py` – `MONTH` used in titles. Change it once a month and rebuild.
-  - `og_images.py` – social preview images in `public/assets/og/` (fonts in `tools/fonts/`)
+  - `public/assets/og/` – designed social preview images (one per page, `default.png` as fallback, alt texts in `tools/og_alt.json`). `og_images.py` only creates an image if one is missing.
   - `build_home.py` – homepage
   - `finalize.py` – canonical, favicon and og tags, fills in the month and "Updated" date, writes `sitemap.xml`. `lastmod` per page only changes when the page content changes (`tools/lastmod.json`).
 

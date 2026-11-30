@@ -38,7 +38,6 @@ def page(slug, title, desc, h1, lead, body, faq, crumb):
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="article">
-<meta property="og:image" content="https://bonusvaultcodes.com/assets/og/{OG.get(slug,"default")}.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Courier+Prime:wght@700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/review.css">

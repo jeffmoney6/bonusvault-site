@@ -7,6 +7,7 @@ from site_config import MONTH
 ROOT = sys.argv[1]
 BASE = "https://bonusvaultcodes.com"
 CASINOS = {"stake", "shuffle", "gamdom", "roobet"}
+ALTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "og_alt.json")))
 STATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "lastmod.json")
 state = json.load(open(STATE)) if os.path.exists(STATE) else {}
 today = datetime.date.today().isoformat()
@@ -26,11 +27,12 @@ for f in sorted(glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True
     if 'rel="icon"' not in t: head_add.append('<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">')
     if 'og:url' not in t: head_add.append(f'<meta property="og:url" content="{BASE}{path}">')
     if 'og:image' not in t:
-        img = rel if rel in CASINOS else "default"
-        head_add.append(f'<meta property="og:image" content="{BASE}/assets/og/{img}.png">')
-    if 'twitter:card' not in t:
-        head_add.append('<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="BonusVault">')
-        head_add.append('<meta name="twitter:card" content="summary_large_image">')
+        name = "home" if path == "/" else (rel if os.path.exists(os.path.join(ROOT, "assets", "og", rel + ".png")) else ("stake" if rel.startswith(("stake-weekly", "stake-promo", "where-to-enter-stake")) else "default"))
+        alt = ALTS.get(name, ALTS.get("default", "BonusVault")).replace('"', "&quot;")
+        img = f"{BASE}/assets/og/{name}.png"
+        head_add.append(f'<meta property="og:image" content="{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="{alt}">')
+        head_add.append(f'<meta property="og:site_name" content="BonusVault"><meta property="og:locale" content="en_US">')
+        head_add.append(f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{img}"><meta name="twitter:image:alt" content="{alt}">')
     if head_add:
         t = t.replace("</title>", "</title>\n" + "\n".join(head_add), 1)
     t = t.replace("{{MONTH}}", MONTH).replace("{MONTH}", MONTH).replace("{{UPDATED}}", "{UPDATED}")

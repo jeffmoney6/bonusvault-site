@@ -54,6 +54,7 @@ def make(key):
         d.text(((stub + x1) // 2, 340), "18+", font=font("BigShouldersDisplay[wght].ttf", 110, 900), fill=STAMP, anchor="mm")
     d.text((70, 585), "18+ only. Gamble responsibly. Terms set by each operator.", font=font("PublicSans[wght].ttf", 22, 500), fill=INK)
     os.makedirs(OUT, exist_ok=True)
+    if os.path.exists(os.path.join(OUT, f"{key}.png")): return
     im.save(os.path.join(OUT, f"{key}.png"), optimize=True)
 
 for k in CARDS: make(k)
