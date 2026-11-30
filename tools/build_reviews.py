@@ -127,23 +127,23 @@ CASINOS = [
  dict(
   slug="stake", name="Stake", code="BONUSVAULT", copy="BONUSVAULT",
   url="https://stake.com/?c=BONUSVAULT",
-  title="Stake Promo Code BONUSVAULT (November 2026) – 200% Welcome Bonus",
-  desc="Use Stake promo code BONUSVAULT to unlock a 200% first deposit bonus. How to claim it, wagering terms, KYC rules, licence and FAQ – updated November 2026.",
+  title="Stake Promo Code BONUSVAULT ({{MONTH}}) – 200% Welcome Bonus",
+  desc="Use Stake promo code BONUSVAULT to unlock a 200% first deposit bonus. How to claim it, wagering terms, KYC rules, licence and FAQ – updated {{MONTH}}.",
   h1='Stake Promo Code: <em>BONUSVAULT</em>',
   lead="Enter the Stake promo code <b>BONUSVAULT</b> when you register to unlock Stake's 200% first deposit bonus. Below you'll find exactly how to claim it, what the wagering terms mean and what to know about KYC before you deposit.",
   big='200%', offer="First deposit bonus", terms="40x wagering. Min. deposit $10. New accounts only. 18+.",
   facts=[("Promo code","BONUSVAULT"),("Welcome offer","200% first deposit bonus"),("Wagering","40x"),("Minimum deposit","$10"),("Products","Casino, live casino, sportsbook"),("Licence","Curaçao (OGL/2024/1451/0918)"),("KYC","Level-based verification")],
   about=["Stake is one of the largest crypto casinos and sportsbooks in the world. It combines thousands of slots and live dealer tables with a full sportsbook covering football, tennis, basketball, esports and much more, all under one account.",
          "The site is built around crypto payments, with Bitcoin, Ethereum, USDT, Litecoin and many other coins supported for deposits and withdrawals. Stake operates under a Curaçao gaming licence."],
-  claim=["Click <b>Claim bonus</b> on this page – the code BONUSVAULT is added automatically.","Create your account. If the code field is empty, type <b>BONUSVAULT</b> in the referral/promo field.","Make your first deposit of at least $10 in crypto.","Activate the welcome bonus and choose casino or sports."],
+  claim=["Click <b>Claim bonus</b> on this page – the code BONUSVAULT is added automatically.","Create your account. If the code field is empty, type <b>BONUSVAULT</b> in the code field. Forgot? You can still add it under Account › Settings › Offers within 24 hours of signing up.","Make your first deposit of at least $10 in crypto.","Ask Stake's live support to add the 200% welcome bonus and say whether you want the casino or sports version. Support may ask you to verify your identity first."],
   bonus=["The welcome bonus doubles your first deposit with a 200% match. Before bonus funds can be withdrawn you need to meet a 40x wagering requirement. As an example, a $50 deposit gives $100 in bonus funds, and you would need to wager the bonus 40 times before cashing it out.",
-         "The promo code can only be added when you create your account, so make sure it's entered before you finish registration. The exact maximum bonus can vary by region – the figure shown on Stake's sign-up page is the one that applies."],
+         "Enter the code when you create your account, or add it under Account › Settings › Offers within 24 hours – after that it can no longer be added. The 200% match itself is added by Stake's live support after your first deposit. The exact maximum bonus can vary by region – the figure Stake confirms is the one that applies. See <a href=\"/where-to-enter-stake-promo-code/\">where to enter the Stake promo code</a> for step-by-step help."],
   pros=["Huge sportsbook and casino in one account","Supports 20+ cryptocurrencies","Large welcome match (200%)","Regular promotions and VIP rewards"],
-  cons=["40x wagering on the welcome bonus","Not available in many countries","Code must be entered at sign-up"],
+  cons=["40x wagering on the welcome bonus","Not available in many countries","Code must be added within 24 hours of sign-up"],
   kyc="Stake uses level-based verification. You can usually start playing with basic details, but higher verification levels (ID and proof of address) can be required for larger withdrawals or when requested by the site.",
   restricted="Stake does not accept players from a long list of countries, including the US, UK, Australia, France, Germany, Italy, Spain, the Netherlands and Sweden. Check the restricted territories in Stake's terms before signing up.",
   faq=[("What is the Stake promo code?","The Stake promo code is BONUSVAULT. Use it when creating your account to unlock the 200% first deposit welcome bonus."),
-       ("Can I add the Stake promo code after registering?","No. The code has to be entered during registration. If you already have an account, the code cannot be added afterwards."),
+       ("Can I add the Stake promo code after registering?","Yes, but only within 24 hours of creating your account: go to Account › Settings › Offers, enter BONUSVAULT and press Submit. After 24 hours the code can no longer be added."),
        ("What is the wagering requirement on the Stake bonus?","The welcome bonus comes with a 40x wagering requirement before bonus funds can be withdrawn."),
        ("Does Stake require KYC?","Stake uses level-based KYC. Basic play is possible with minimal details, but ID verification can be required for higher levels and larger withdrawals."),
        ("Is Stake available in my country?","Stake blocks players from many countries. Check the restricted territories list in Stake's terms before signing up.")],
@@ -151,8 +151,8 @@ CASINOS = [
  dict(
   slug="shuffle", name="Shuffle", code="BONUSVAULT", copy="BONUSVAULT",
   url="https://shuffle.com?r=BONUSVAULT",
-  title="Shuffle Referral Code BONUSVAULT (November 2026) – 200% Deposit Bonus",
-  desc="Shuffle referral code BONUSVAULT unlocks a 200% first deposit match. Minimum deposit, 40x wagering, KYC steps and FAQ explained – updated November 2026.",
+  title="Shuffle Referral Code BONUSVAULT ({{MONTH}}) – 200% Deposit Bonus",
+  desc="Shuffle referral code BONUSVAULT unlocks a 200% first deposit match. Minimum deposit, 40x wagering, KYC steps and FAQ explained – updated {{MONTH}}.",
   h1='Shuffle Referral Code: <em>BONUSVAULT</em>',
   lead="Sign up with the Shuffle referral code <b>BONUSVAULT</b> to claim a 200% match on your first deposit. Here's how the offer works, the terms that matter, and what verification you'll need to complete first.",
   big='200%', offer="First deposit match", terms="Min. deposit $100. 40x wagering on deposit + bonus. KYC level 1 required. 18+.",
@@ -175,8 +175,8 @@ CASINOS = [
  dict(
   slug="gamdom", name="Gamdom", code="DREAMBIG", copy="dreambig",
   url="https://gamdom.com/r/dreambig",
-  title="Gamdom Promo Code DREAMBIG (November 2026) – 15% Instant Rakeback",
-  desc="Gamdom promo code DREAMBIG gives new players 15% instant rakeback for 7 days with no wagering. How to claim, terms, KYC and FAQ – updated November 2026.",
+  title="Gamdom Promo Code DREAMBIG ({{MONTH}}) – 15% Instant Rakeback",
+  desc="Gamdom promo code DREAMBIG gives new players 15% instant rakeback for 7 days with no wagering. How to claim, terms, KYC and FAQ – updated {{MONTH}}.",
   h1='Gamdom Promo Code: <em>DREAMBIG</em>',
   lead="Join Gamdom with the promo code <b>DREAMBIG</b> and get 15% instant rakeback on your bets for your first 7 days – with no wagering requirement. Here's how it works and how to make the most of it.",
   big='15% <small>rakeback</small>', offer="Instant rakeback for 7 days", terms="No wagering on rakeback. Claim soon after sign-up. New accounts only. 18+.",
@@ -199,8 +199,8 @@ CASINOS = [
  dict(
   slug="roobet", name="Roobet", code="VAULRBONUS", copy="vaulrbonus",
   url="https://roobet.com/?ref=vaulrbonus",
-  title="Roobet Promo Code VAULRBONUS (November 2026) – 20% Cashback",
-  desc="Roobet promo code VAULRBONUS: new players get 20% cashback over their first 7 days. How to claim, limits, KYC and FAQ – updated November 2026.",
+  title="Roobet Promo Code VAULRBONUS ({{MONTH}}) – 20% Cashback",
+  desc="Roobet promo code VAULRBONUS: new players get 20% cashback over their first 7 days. How to claim, limits, KYC and FAQ – updated {{MONTH}}.",
   h1='Roobet Promo Code: <em>VAULRBONUS</em>',
   lead="Sign up at Roobet with the promo code <b>VAULRBONUS</b> and collect 20% cashback during your first 7 days. Below: how to claim it, the limits, and what else Roobet offers new players.",
   big='20% <small>cashback</small>', offer="Cashback on your first 7 days", terms="Offer varies by region. Daily and total caps apply. New accounts only. 18+.",
@@ -269,7 +269,7 @@ def page(c):
 <div class="crumbs"><a href="/">BonusVault</a> › {n} promo code</div>
 <h1>{c["h1"]}</h1>
 <p class="lead">{c["lead"]}</p>
-<div class="byline"><span>By the <a href="/about/">BonusVault editorial team</a></span><span>Updated November 2026</span><span><a href="/how-we-rate/">How we rate</a></span></div>
+<div class="byline"><span>By the <a href="/about/">BonusVault editorial team</a></span><span>Updated {{UPDATED}}</span><span><a href="/how-we-rate/">How we rate</a></span></div>
 
 <div class="box">
   <div>
@@ -318,7 +318,7 @@ def page(c):
 </main>
 
 <footer><div class="wrap">
-<div class="flinks"><a href="/about/">About BonusVault</a><a href="/how-we-rate/">How we rate</a><a href="/responsible-gambling/">Responsible gambling</a></div>
+<div class="flinks"><a href="/about/">About BonusVault</a><a href="/how-we-rate/">How we rate</a><a href="/affiliate-disclosure/">Affiliate disclosure</a><a href="/privacy-policy/">Privacy policy</a><a href="/contact/">Contact</a><a href="/responsible-gambling/">Responsible gambling</a></div>
 <p><b style="color:var(--text)">Affiliate disclosure:</b> BonusVault may earn a commission when you sign up through our links, at no extra cost to you. BonusVault is an independent comparison site and does not offer gambling services. Content is intended only for adults in jurisdictions where online gambling is legal and where the listed operators accept players. Bonus terms are set by each operator and can change at any time.</p>
 <p style="margin-top:14px">© 2026 BonusVault</p>
 </div></footer>

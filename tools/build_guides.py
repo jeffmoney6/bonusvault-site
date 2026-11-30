@@ -38,6 +38,7 @@ def page(slug, title, desc, h1, lead, body, faq, crumb):
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://bonusvaultcodes.com/assets/og/{OG.get(slug,"default")}.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Courier+Prime:wght@700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/review.css">
@@ -53,7 +54,7 @@ def page(slug, title, desc, h1, lead, body, faq, crumb):
 <div class="crumbs"><a href="../">BonusVault</a> › {crumb}</div>
 <h1>{h1}</h1>
 <p class="lead">{lead}</p>
-<div class="byline"><span>By the <a href="../about/">BonusVault editorial team</a></span><span>Updated November 2026</span></div>
+<div class="byline"><span>By the <a href="../about/">BonusVault editorial team</a></span><span>Updated {{UPDATED}}</span></div>
 {body}
 <h2>FAQ</h2>
 {faqhtml(faq)}
@@ -62,7 +63,7 @@ def page(slug, title, desc, h1, lead, body, faq, crumb):
 <div class="note" style="margin-top:34px"><b>Gamble responsibly.</b> Gambling should be entertainment, not a way to make money. Set a budget and use deposit limits. Need help? Visit <a href="https://www.begambleaware.org" target="_blank" rel="noopener">BeGambleAware.org</a> or <a href="https://www.gamblersanonymous.org" target="_blank" rel="noopener">Gamblers Anonymous</a>.</div>
 </main>
 <footer><div class="wrap">
-<div class="flinks"><a href="../about/">About BonusVault</a><a href="../how-we-rate/">How we rate</a><a href="../responsible-gambling/">Responsible gambling</a></div>
+<div class="flinks"><a href="../about/">About BonusVault</a><a href="../how-we-rate/">How we rate</a><a href="../affiliate-disclosure/">Affiliate disclosure</a><a href="../privacy-policy/">Privacy policy</a><a href="../contact/">Contact</a><a href="../responsible-gambling/">Responsible gambling</a></div>
 <p><b style="color:var(--text)">Affiliate disclosure:</b> BonusVault may earn a commission when you sign up through our links, at no extra cost to you. BonusVault is an independent comparison site and does not offer gambling services. Content is intended only for adults in jurisdictions where online gambling is legal and where the listed operators accept players. Bonus terms are set by each operator and can change at any time.</p>
 <p style="margin-top:14px">© 2026 BonusVault</p>
 </div></footer>
@@ -80,6 +81,7 @@ def trow(cells, casino=None, head=False):
     attr = f' data-casino="{casino}"' if casino else ""
     return f"<tr{attr}>" + "".join(f"<{tag}>{x}</{tag}>" for x in cells) + "</tr>"
 
+OG = {}
 CMP_CSS = '<style>.cmp th{width:auto}.cmp td,.cmp th{font-size:14px}</style>'
 
 GUIDES = {}
@@ -91,8 +93,8 @@ rows = trow(["Sportsbook","Best for","Welcome offer","Code"], head=True) + \
   trow(["Gamdom","Esports &amp; CS2","15% rakeback, 7 days","DREAMBIG"],"gamdom") + \
   trow(["Roobet","Large live &amp; esports book","No sports welcome bonus","VAULRBONUS"],"roobet")
 GUIDES["best-crypto-sportsbooks"] = dict(
- title="Best Crypto Sportsbooks (November 2026) – Bonuses &amp; Codes Compared",
- desc="Compare the best crypto sportsbooks: Stake, Shuffle, Gamdom and Roobet. Welcome offers, promo codes, KYC and what each one is best for – updated November 2026.",
+ title="Best Crypto Sportsbooks ({{MONTH}}) – Bonuses &amp; Codes Compared",
+ desc="Compare the best crypto sportsbooks: Stake, Shuffle, Gamdom and Roobet. Welcome offers, promo codes, KYC and what each one is best for – updated {{MONTH}}.",
  h1="Best <em>crypto sportsbooks</em> in 2026", crumb="Best crypto sportsbooks",
  lead="Want to bet on football, tennis or esports with crypto? These are the crypto sportsbooks we compare, what each one does best, and the codes that unlock their welcome offers. For the bonuses alone, see <a href=\"../sports-betting-bonuses/\">sports betting bonuses</a>.",
  body=CMP_CSS + f"""<h2>Quick comparison</h2><table class="cmp">{rows}</table>
@@ -122,7 +124,7 @@ GUIDES["best-crypto-sportsbooks"] = dict(
 # 2 No wagering bonuses
 GUIDES["no-wagering-casino-bonuses"] = dict(
  title="No Wagering Casino Bonuses (2026) – Rakeback &amp; Cashback Offers",
- desc="Crypto casino bonuses with no wagering requirements: Gamdom 15% rakeback and Roobet 20% cashback. How no-wagering offers work vs deposit bonuses – November 2026.",
+ desc="Crypto casino bonuses with no wagering requirements: Gamdom 15% rakeback and Roobet 20% cashback. How no-wagering offers work vs deposit bonuses – {{MONTH}}.",
  h1="No wagering <em>casino bonuses</em>", crumb="No wagering bonuses",
  lead="Most deposit bonuses must be wagered many times before you can withdraw. No-wagering offers skip that – what you get back is yours to keep. Here are the no-wagering welcome offers we track and how they compare with classic deposit bonuses.",
  body=f"""<h2>What does "no wagering" mean?</h2>
@@ -152,7 +154,7 @@ rows = trow(["","Stake","Roobet"], head=True) + \
  trow(["KYC","Level-based","On request"])
 GUIDES["stake-vs-roobet"] = dict(
  title="Stake vs Roobet (2026) – Which Crypto Casino Is Better?",
- desc="Stake vs Roobet compared: welcome bonuses, wagering, minimum deposit, KYC and sportsbook. Find out which crypto casino suits you – updated November 2026.",
+ desc="Stake vs Roobet compared: welcome bonuses, wagering, minimum deposit, KYC and sportsbook. Find out which crypto casino suits you – updated {{MONTH}}.",
  h1="Stake vs <em>Roobet</em>", crumb="Stake vs Roobet",
  lead="Stake and Roobet are two of the best-known crypto casinos, but their welcome offers work very differently. Here's a side-by-side comparison to help you pick.",
  body=CMP_CSS + f"""<h2>Side-by-side</h2><table class="cmp">{rows}</table>
@@ -178,7 +180,7 @@ rows = trow(["","Stake","Shuffle"], head=True) + \
  trow(["Sportsbook","Yes","Yes"])
 GUIDES["stake-vs-shuffle"] = dict(
  title="Stake vs Shuffle (2026) – Bonus, Wagering &amp; KYC Compared",
- desc="Stake vs Shuffle: both offer a 200% welcome bonus, but minimum deposit, wagering and KYC differ. Full comparison and codes – updated November 2026.",
+ desc="Stake vs Shuffle: both offer a 200% welcome bonus, but minimum deposit, wagering and KYC differ. Full comparison and codes – updated {{MONTH}}.",
  h1="Stake vs <em>Shuffle</em>", crumb="Stake vs Shuffle",
  lead="Stake and Shuffle both advertise a 200% welcome bonus, so the details decide which one is better for you. Here's how they compare.",
  body=CMP_CSS + f"""<h2>Side-by-side</h2><table class="cmp">{rows}</table>
@@ -216,7 +218,7 @@ GUIDES["rakeback-explained"] = dict(
 # 6 KYC guide
 GUIDES["crypto-casino-kyc"] = dict(
  title="Crypto Casino KYC Explained (2026) – When Do You Need to Verify?",
- desc="When do crypto casinos ask for KYC verification? What documents are needed and how Stake, Shuffle, Gamdom and Roobet handle KYC – updated November 2026.",
+ desc="When do crypto casinos ask for KYC verification? What documents are needed and how Stake, Shuffle, Gamdom and Roobet handle KYC – updated {{MONTH}}.",
  h1="Crypto casino <em>KYC</em> explained", crumb="Crypto casino KYC",
  lead="KYC (Know Your Customer) is identity verification. Even crypto casinos can ask for it. Here's when it usually happens, what you may need, and how the casinos we compare handle it.",
  body=CMP_CSS + f"""<h2>What is KYC?</h2>
@@ -233,6 +235,7 @@ GUIDES["crypto-casino-kyc"] = dict(
       ("Can I avoid KYC by using a VPN?","No. Using a VPN to get around restrictions breaks casino rules and can lead to closed accounts and lost winnings.")])
 
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"new_guides.py")).read())
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"stake_pages.py")).read())
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"trust_pages.py")).read())
 
 GUIDE_TITLES = {

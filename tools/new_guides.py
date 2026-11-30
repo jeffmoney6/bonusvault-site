@@ -160,7 +160,7 @@ GUIDES["how-to-deposit-crypto-casino"] = dict(
 
 GUIDES["cs2-esports-betting-crypto"] = dict(
  title="CS2 &amp; Esports Betting With Crypto (2026) – Sites, Bonuses &amp; Tips",
- desc="Where to bet on CS2, Dota 2, League of Legends and Valorant with crypto. Esports betting sites, welcome offers, codes and tips – updated November 2026.",
+ desc="Where to bet on CS2, Dota 2, League of Legends and Valorant with crypto. Esports betting sites, welcome offers, codes and tips – updated {{MONTH}}.",
  h1="CS2 &amp; esports betting <em>with crypto</em>", crumb="Esports betting with crypto",
  lead="Esports betting is one of the fastest-growing parts of crypto gambling. Here's where to bet on CS2 and other esports with crypto, the welcome offers available, and what to keep in mind.",
  body="""<h2>Popular esports to bet on</h2>

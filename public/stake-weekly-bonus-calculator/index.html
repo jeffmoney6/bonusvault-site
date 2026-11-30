@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stake Weekly Bonus Calculator (December 2026) – Estimate Your Weekly Boost</title>
+<link rel="canonical" href="https://bonusvaultcodes.com/stake-weekly-bonus-calculator/">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<meta property="og:url" content="https://bonusvaultcodes.com/stake-weekly-bonus-calculator/">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="BonusVault">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Free Stake weekly bonus calculator. Estimate your Stake weekly boost from last week&#x27;s wagers, game type and VIP level, plus how the weekly bonus works and when it&#x27;s paid.">
+<meta property="og:title" content="Stake Weekly Bonus Calculator (December 2026) – Estimate Your Weekly Boost">
+<meta property="og:description" content="Free Stake weekly bonus calculator. Estimate your Stake weekly boost from last week&#x27;s wagers, game type and VIP level, plus how the weekly bonus works and when it&#x27;s paid.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bonusvaultcodes.com/assets/og/stake.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Courier+Prime:wght@700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/review.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is the Stake weekly bonus calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Stake says it's based on your wagering over the previous 7 days plus a base amount tied to your VIP level. The exact formula isn't published."}}, {"@type": "Question", "name": "When is the Stake weekly bonus paid?", "acceptedAnswer": {"@type": "Answer", "text": "Every Saturday at 12:30 GMT, in Stake's VIP-only Telegram group."}}, {"@type": "Question", "name": "What VIP level do I need for the Stake weekly bonus?", "acceptedAnswer": {"@type": "Answer", "text": "Bronze or higher. Bronze is reached after $10,000 in total wagers."}}, {"@type": "Question", "name": "Is this Stake weekly bonus calculator accurate?", "acceptedAnswer": {"@type": "Answer", "text": "It's an estimate. Add one weekly boost you've already received to get an estimate based on your own account instead of a rough range."}}]}</script>
+</head>
+<body>
+<div class="notice"><b>18+ only.</b> Not intended for users in countries where online gambling is prohibited or where the listed casinos do not accept players. Gamble responsibly.</div>
+<header><div class="wrap wide bar">
+<a class="logo" href="../"><svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><path d="M2 2h30v6a4 4 0 0 0 0 8v6H2v-6a4 4 0 0 0 0-8z" fill="#FFD84D" stroke="#17213A" stroke-width="2.2" stroke-linejoin="round"/><path d="M23 4v16" stroke="#17213A" stroke-width="2" stroke-dasharray="2.5 2.5"/></svg>BonusVault</a>
+<nav><a class="home" href="../">All offers</a><a data-casino="stake" href="../stake/">Stake</a><a data-casino="shuffle" href="../shuffle/">Shuffle</a><a data-casino="gamdom" href="../gamdom/">Gamdom</a><a data-casino="roobet" href="../roobet/">Roobet</a></nav>
+</div></header>
+<main class="wrap">
+<div class="crumbs"><a href="../">BonusVault</a> › Stake weekly bonus calculator</div>
+<h1>Stake <em>weekly bonus</em> calculator</h1>
+<p class="lead">Stake's weekly boost depends on how much you wagered in the last 7 days and your VIP level. Stake doesn't publish the exact formula, so this calculator gives an honest ballpark – and a personal estimate if you add one boost you've already received.</p>
+<div class="byline"><span>By the <a href="../about/">BonusVault editorial team</a></span><span>Updated 30 November 2026</span></div>
+<style>
+.calc{background:var(--white);border:2px solid var(--ink);border-radius:8px;padding:24px;margin:24px 0}
+.calc .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.calc label{display:block;font-size:14px;color:var(--ink);font-weight:600;margin-bottom:6px}
+.calc input,.calc select{width:100%;background:var(--paper);border:2px solid var(--ink);border-radius:6px;color:var(--ink);padding:12px;font-size:16px;font-family:inherit}
+.calc input:focus,.calc select:focus{outline:3px solid var(--stamp);outline-offset:1px}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.res div{background:var(--ticket);border:2px solid var(--ink);border-radius:6px;padding:14px}
+.res span{display:block;font-size:13px;color:#3B3510;font-weight:600}
+.res b{display:block;font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:36px;line-height:1;color:var(--ink);margin-top:4px}
+@media(max-width:760px){.calc .row,.res{grid-template-columns:1fr}}
+</style>
+<style>.res4{grid-template-columns:repeat(3,1fr)}.calc .hint{font-size:13px;color:var(--muted);margin-top:4px}
+.calc fieldset{border:2px dashed var(--ink);border-radius:6px;padding:14px;margin-top:16px}
+.calc legend{font-weight:700;padding:0 6px}#sw-msg{margin-top:12px;font-weight:600}</style>
+<div class="calc">
+  <div class="row">
+    <div><label for="sw-w">Wagered in the last 7 days ($)</label><input id="sw-w" type="number" min="0" value="20000"></div>
+    <div><label for="sw-g">What you mostly played</label><select id="sw-g">
+      <option value="1">Stake Originals (about 1% edge)</option>
+      <option value="3.5" selected>Slots (about 3.5% edge)</option>
+      <option value="1.5">Live casino tables (about 1.5% edge)</option>
+      <option value="5">Sports bets (about 5% margin)</option></select></div>
+    <div><label for="sw-t">Total wagered on your account ever ($)</label><input id="sw-t" type="number" min="0" value="60000"><div class="hint">Used to check your VIP level. Bronze starts at $10,000.</div></div>
+    <div><label for="sw-e">House edge (%) – edit if you know it</label><input id="sw-e" type="number" min="0" step="0.1" value="3.5"></div>
+  </div>
+  <fieldset><legend>Optional: make it personal</legend>
+    <div class="row">
+      <div><label for="sw-pb">A weekly boost you received ($)</label><input id="sw-pb" type="number" min="0" placeholder="e.g. 25"></div>
+      <div><label for="sw-pw">What you wagered that week ($)</label><input id="sw-pw" type="number" min="0" placeholder="e.g. 15000"></div>
+    </div>
+    <div class="hint">With one real boost, the calculator uses your own ratio instead of a rough range.</div>
+  </fieldset>
+  <div class="res res4">
+    <div><span>Expected house edge cost</span><b id="sw-r1">$700</b></div>
+    <div><span>Rakeback (5% of edge)</span><b id="sw-r2">$35</b></div>
+    <div><span>Weekly boost estimate</span><b id="sw-r3">$35–$105</b></div>
+  </div>
+  <p id="sw-msg"></p>
+  <p class="terms" style="margin-top:8px">Stake doesn't publish its weekly boost formula. The rough range assumes the boost returns 5–15% of the expected house edge on your week's play; Stake also adds a base amount tied to your VIP level. Treat the result as a ballpark, not a promise.</p>
+</div>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var f=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+  var levels=[[1e9,'Obsidian'],[5e8,'Diamond V'],[2.5e8,'Diamond IV'],[1e8,'Diamond III'],[5e7,'Diamond II'],[2.5e7,'Diamond'],[1e7,'Platinum VI'],[5e6,'Platinum V'],[2.5e6,'Platinum IV'],[1e6,'Platinum III'],[5e5,'Platinum II'],[2.5e5,'Platinum'],[1e5,'Gold'],[5e4,'Silver'],[1e4,'Bronze']];
+  $('sw-g').addEventListener('change',function(){ $('sw-e').value=$('sw-g').value; calc(); });
+  function calc(){
+    var w=+$('sw-w').value||0, e=(+$('sw-e').value||0)/100, tot=+$('sw-t').value||0;
+    var pb=+$('sw-pb').value||0, pw=+$('sw-pw').value||0;
+    var cost=w*e, lvl=null;
+    for(var i=0;i<levels.length;i++){ if(tot>=levels[i][0]){ lvl=levels[i][1]; break; } }
+    $('sw-r1').textContent=f(cost);
+    if(!lvl){
+      $('sw-r2').textContent='$0'; $('sw-r3').textContent='Not yet';
+      $('sw-msg').textContent='Weekly boosts start at Bronze. You need '+f(1e4-tot)+' more in total wagers to reach it.';
+      return;
+    }
+    $('sw-r2').textContent=f(cost*0.05);
+    if(pb>0 && pw>0){
+      $('sw-r3').textContent=f(pb*(w/pw));
+      $('sw-msg').textContent='VIP level: '+lvl+'. Estimate based on your own past boost ('+f(pb)+' on '+f(pw)+' wagered).';
+    } else {
+      $('sw-r3').textContent=f(cost*0.05)+'–'+f(cost*0.15);
+      $('sw-msg').textContent='VIP level: '+lvl+'. Add one of your past boosts above for a personal estimate.';
+    }
+  }
+  ['sw-w','sw-e','sw-t','sw-pb','sw-pw'].forEach(function(i){ $(i).addEventListener('input',calc); });
+  calc();
+})();
+</script><style>.cmp th{width:auto}.cmp td,.cmp th{font-size:14px}</style><h2>How the Stake weekly boost works</h2>
+<p>According to <a href="https://intercom.help/stake-casino/en/articles/4793501-stake-vip-program-overview" target="_blank" rel="noopener">Stake's VIP program page</a>, the weekly boost is calculated from your wagering over the previous 7 days plus a base amount tied to your VIP level. The more you wagered, the higher the boost.</p>
+<ul class="list">
+<li><b>Who gets it:</b> players at Bronze VIP or higher. Bronze starts at $10,000 in total wagers.</li>
+<li><b>When:</b> every Saturday at 12:30 GMT.</li>
+<li><b>Where:</b> posted in Stake's VIP-only Telegram group, which you're invited to when you reach Bronze.</li>
+</ul>
+<h2>Stake VIP levels</h2>
+<table class="cmp"><tr><th>VIP level</th><th>Total wagered</th><th>What unlocks</th></tr><tr><td>Bronze</td><td>$10,000</td><td>Rakeback, weekly boost, monthly bonus</td></tr><tr><td>Silver</td><td>$50,000</td><td>Same as Bronze, bigger base amounts</td></tr><tr><td>Gold</td><td>$100,000</td><td>Same as Bronze, bigger base amounts</td></tr><tr><td>Platinum</td><td>$250,000</td><td>Daily reload added</td></tr><tr><td>Platinum II–III</td><td>$500,000 – $1M</td><td>Bigger reloads</td></tr><tr><td>Platinum IV–VI</td><td>$2.5M – $10M</td><td>Dedicated VIP host</td></tr><tr><td>Diamond</td><td>$25M+</td><td>Customised benefits</td></tr></table>
+<p>Source: <a href="https://intercom.help/stake-casino/en/articles/4793501-stake-vip-program-overview" target="_blank" rel="noopener">Stake help center</a>. The monthly bonus is paid by email around the 15th, so make sure your email address is confirmed.</p>
+<h2>Why no calculator can be exact</h2>
+<p>Every "Stake weekly bonus calculator" online is an estimate, including this one. Stake keeps the formula private and the base amount per VIP level isn't public. What you <i>can</i> calculate exactly is the expected house edge on your play – wagered amount × house edge – which is what the boost and rakeback are partly giving back.</p>
+<div class="note"><b>Don't wager more to chase a bigger boost.</b> The boost only returns a small slice of the expected loss on extra play. Wagering an extra $10,000 on slots costs about $350 in expected house edge, far more than any boost it adds.</div>
+<h2>Not a Stake player yet?</h2>
+<p>New players can use code BONUSVAULT at sign-up. It activates rakeback on your account and lets you request Stake's 200% first deposit bonus. See the full <a href="../stake/">Stake promo code guide</a>.</p>
+<div class="box" data-casino="stake">
+  <div><div class="label" style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;font-weight:600">Stake</div>
+    <div class="big">200%</div><div class="offer-l">First deposit bonus</div><div class="terms">40x wagering. Min. deposit $10. 18+.</div></div>
+  <div class="cta"><div class="code">Code <b>BONUSVAULT</b><button class="copy" data-code="BONUSVAULT">COPY</button></div>
+    <a class="btn" href="https://stake.com/?c=BONUSVAULT" target="_blank" rel="sponsored nofollow noopener">Claim Stake bonus</a>
+    <a href="../stake/" style="text-align:center;font-size:13px;text-decoration:none">Full Stake code guide</a></div>
+</div>
+<h2>FAQ</h2>
+<details><summary>How is the Stake weekly bonus calculated?</summary><p>Stake says it's based on your wagering over the previous 7 days plus a base amount tied to your VIP level. The exact formula isn't published.</p></details><details><summary>When is the Stake weekly bonus paid?</summary><p>Every Saturday at 12:30 GMT, in Stake's VIP-only Telegram group.</p></details><details><summary>What VIP level do I need for the Stake weekly bonus?</summary><p>Bronze or higher. Bronze is reached after $10,000 in total wagers.</p></details><details><summary>Is this Stake weekly bonus calculator accurate?</summary><p>It's an estimate. Add one weekly boost you've already received to get an estimate based on your own account instead of a rough range.</p></details>
+<h2>More guides</h2>
+<div class="others"><a href="../best-crypto-sportsbooks/"><b>Best crypto sportsbooks</b><span>Read guide</span></a><a data-needs="gamdom,roobet" href="../no-wagering-casino-bonuses/"><b>No wagering bonuses</b><span>Read guide</span></a><a data-needs="stake,roobet" href="../stake-vs-roobet/"><b>Stake vs Roobet</b><span>Read guide</span></a><a data-needs="stake,shuffle" href="../stake-vs-shuffle/"><b>Stake vs Shuffle</b><span>Read guide</span></a><a data-needs="gamdom" href="../rakeback-explained/"><b>What is rakeback?</b><span>Read guide</span></a><a href="../crypto-casino-kyc/"><b>Crypto casino KYC</b><span>Read guide</span></a><a href="../wagering-calculator/"><b>Wagering calculator</b><span>Read guide</span></a><a href="../rakeback-calculator/"><b>Rakeback calculator</b><span>Read guide</span></a><a href="../best-crypto-for-casino-deposits/"><b>Best crypto for deposits</b><span>Read guide</span></a><a href="../how-to-deposit-crypto-casino/"><b>How to deposit crypto</b><span>Read guide</span></a><a data-needs="gamdom,stake" href="../cs2-esports-betting-crypto/"><b>CS2 &amp; esports betting</b><span>Read guide</span></a><a href="../house-edge-explained/"><b>What is house edge?</b><span>Read guide</span></a><a href="../sports-betting-bonuses/"><b>Sports betting bonuses</b><span>Read guide</span></a><a data-needs="stake" href="../stake-promo-code-existing-users/"><b>Stake codes for existing users</b><span>Read guide</span></a><a data-needs="stake" href="../where-to-enter-stake-promo-code/"><b>Where to enter the Stake code</b><span>Read guide</span></a></div>
+<div class="note" style="margin-top:34px"><b>Gamble responsibly.</b> Gambling should be entertainment, not a way to make money. Set a budget and use deposit limits. Need help? Visit <a href="https://www.begambleaware.org" target="_blank" rel="noopener">BeGambleAware.org</a> or <a href="https://www.gamblersanonymous.org" target="_blank" rel="noopener">Gamblers Anonymous</a>.</div>
+</main>
+<footer><div class="wrap">
+<div class="flinks"><a href="../about/">About BonusVault</a><a href="../how-we-rate/">How we rate</a><a href="../affiliate-disclosure/">Affiliate disclosure</a><a href="../privacy-policy/">Privacy policy</a><a href="../contact/">Contact</a><a href="../responsible-gambling/">Responsible gambling</a></div>
+<p><b style="color:var(--text)">Affiliate disclosure:</b> BonusVault may earn a commission when you sign up through our links, at no extra cost to you. BonusVault is an independent comparison site and does not offer gambling services. Content is intended only for adults in jurisdictions where online gambling is legal and where the listed operators accept players. Bonus terms are set by each operator and can change at any time.</p>
+<p style="margin-top:14px">© 2026 BonusVault</p>
+</div></footer>
+<div class="toast" id="toast">Code copied</div>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){var code=b.getAttribute('data-code');var t=document.getElementById('toast');function done(){t.textContent='Code '+code.toUpperCase()+' copied';t.classList.add('show');setTimeout(function(){t.classList.remove('show')},1600)}try{navigator.clipboard.writeText(code).then(done,done)}catch(e){done()}})});
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4934c7cfb1ab488e8a4f767b491674e8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -64,6 +64,21 @@ table_rows = "".join(
 
 ANALYTICS = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4934c7cfb1ab488e8a4f767b491674e8"}'></script><!-- End Cloudflare Web Analytics -->"""
 
+
+_FAQ_HOME = [
+ ("How do I use a bonus code?","Click Claim on the casino you want. The code is usually added automatically. If not, copy it and paste it into the referral or promo field when you register. Codes normally can't be added after the account is created."),
+ ("What is rakeback?","Rakeback gives you back a share of the casino's edge on every bet, win or lose. Unlike a deposit bonus, it usually has no wagering requirement."),
+ ("What does a wagering requirement mean?","It's how many times you need to bet a bonus before you can withdraw it. 40x on a $100 bonus means $4,000 in bets."),
+ ("Do I need to verify my identity?","It depends on the casino. Some verify you before the bonus is credited, others only on request or before larger withdrawals."),
+ ("Why can't I see some casinos?","Casinos that don't accept players from your country are hidden. Using a VPN to get around this breaks the casinos' rules and can lead to closed accounts and lost winnings."),
+]
+_BASE = "https://bonusvaultcodes.com/"
+HOME_SCHEMA = "".join('<script type="application/ld+json">' + json.dumps(s) + '</script>\n' for s in [
+ {"@context":"https://schema.org","@type":"WebSite","@id":_BASE+"#website","name":"BonusVault","url":_BASE,"publisher":{"@id":_BASE+"#org"},"inLanguage":"en"},
+ {"@context":"https://schema.org","@type":"Organization","@id":_BASE+"#org","name":"BonusVault","url":_BASE,"logo":_BASE+"assets/favicon.svg","email":"contact@bonusvaultcodes.com","description":"Independent comparison site for crypto casino and sportsbook bonus codes."},
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in _FAQ_HOME]},
+])
+
 HTML = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -71,7 +86,10 @@ HTML = f"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BonusVault – Crypto Casino Bonus Codes Compared</title>
 <meta name="description" content="Bonus codes for Stake, Gamdom, Roobet and Shuffle, compared side by side: welcome offers, wagering, minimum deposit and KYC. 18+ only.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta property="og:title" content="BonusVault – Crypto Casino Bonus Codes Compared">
+<meta property="og:description" content="Bonus codes for Stake, Gamdom, Roobet and Shuffle, compared side by side.">
+<meta property="og:type" content="website">
+{HOME_SCHEMA}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Courier+Prime:wght@700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{{
@@ -329,7 +347,7 @@ footer p{{max-width:52em;margin-top:8px}}
 
 <footer>
   <div class="wrap">
-    <div class="links"><a href="about/">About BonusVault</a><a href="how-we-rate/">How we rate</a><a href="responsible-gambling/">Responsible gambling</a></div>
+    <div class="links"><a href="about/">About BonusVault</a><a href="how-we-rate/">How we rate</a><a href="affiliate-disclosure/">Affiliate disclosure</a><a href="privacy-policy/">Privacy policy</a><a href="contact/">Contact</a><a href="responsible-gambling/">Responsible gambling</a></div>
     <p><strong>Affiliate disclosure:</strong> BonusVault may earn a commission when you sign up through our links. It doesn't cost you anything and doesn't change the offer you get.</p>
     <p>BonusVault is an independent comparison site and doesn't offer gambling services. Bonus terms are set by each casino and can change at any time.</p>
     <p>© 2026 BonusVault</p>

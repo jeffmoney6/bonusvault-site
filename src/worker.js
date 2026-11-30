@@ -29,8 +29,7 @@ const CASINO_BLOCKED = {
 const ONTARIO_BLOCKED = new Set(["stake", "shuffle", "roobet"]);
 
 const CASINOS = Object.keys(CASINO_BLOCKED);
-const GUIDE_NEEDS = {"stake-vs-roobet": ["stake", "roobet"], "stake-vs-shuffle": ["stake", "shuffle"], "no-wagering-casino-bonuses": ["gamdom", "roobet"], "rakeback-explained": ["gamdom"], "cs2-esports-betting-crypto": ["gamdom", "stake"]};
-const PAGES = ["/", "/stake/", "/shuffle/", "/gamdom/", "/roobet/", "/best-crypto-sportsbooks/", "/no-wagering-casino-bonuses/", "/stake-vs-roobet/", "/stake-vs-shuffle/", "/rakeback-explained/", "/crypto-casino-kyc/", "/wagering-calculator/", "/rakeback-calculator/", "/best-crypto-for-casino-deposits/", "/how-to-deposit-crypto-casino/", "/cs2-esports-betting-crypto/", "/house-edge-explained/", "/sports-betting-bonuses/", "/how-we-rate/", "/about/", "/responsible-gambling/"];
+const GUIDE_NEEDS = {"stake-vs-roobet": ["stake", "roobet"], "stake-vs-shuffle": ["stake", "shuffle"], "no-wagering-casino-bonuses": ["gamdom", "roobet"], "rakeback-explained": ["gamdom"], "cs2-esports-betting-crypto": ["gamdom", "stake"], "stake-weekly-bonus-calculator": ["stake"], "stake-promo-code-existing-users": ["stake"], "where-to-enter-stake-promo-code": ["stake"]};
 
 const BLOCK_PAGE = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -77,12 +76,9 @@ export default {
         headers: { "content-type": "text/plain;charset=UTF-8" }
       });
     }
+    // Sitemap is a static file built by tools/finalize.py (real lastmod per page).
     if (path === "/sitemap.xml") {
-      const today = new Date().toISOString().slice(0, 10);
-      const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-        PAGES.map(p => `  <url><loc>${origin}${p}</loc><lastmod>${today}</lastmod></url>`).join("\n") +
-        `\n</urlset>\n`;
-      return new Response(body, { headers: { "content-type": "application/xml;charset=UTF-8" } });
+      return env.ASSETS.fetch(request);
     }
     // IndexNow key file – must be reachable for Bing/IndexNow.
     if (url.pathname === "/654af9cf2b84bc47db02d4ce176cecf4.txt") {
