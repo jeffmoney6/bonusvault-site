@@ -207,7 +207,7 @@ EXTRA_NEEDS = {"cs2-esports-betting-crypto":"gamdom,stake"}
 
 # ---- Sports betting bonuses page ----
 _sb_rows = trow(["Sportsbook","Sports welcome offer","Wagering","Good to know","Code"], head=True) + \
-  trow(["<a href=\"../stake/\">Stake</a>","200% first deposit bonus (sports version)","40x","From $10. Only bets up to 1% of your deposit count towards wagering.","BONUSVAULT"],"stake") + \
+  trow(["<a href=\"../stake/\">Stake</a>","200% first deposit bonus (sports version)","40x on deposit + bonus","From $10. Only bets up to 1% of your deposit count towards wagering.","BONUSVAULT"],"stake") + \
   trow(["<a href=\"../gamdom/\">Gamdom</a>","15% instant rakeback for 7 days","None","Works on sports and esports bets. Activate within 6 hours of sign-up.","DREAMBIG"],"gamdom") + \
   trow(["<a href=\"../shuffle/\">Shuffle</a>","200% deposit match (separate sports bonus)","Varies by region","Sports and casino bonus can't be combined. Minimum odds apply.","BONUSVAULT"],"shuffle") + \
   trow(["<a href=\"../roobet/\">Roobet</a>","No dedicated sports welcome bonus","–","Sportsbook promos are mostly bet insurance and odds boosts.","VAULRBONUS"],"roobet")
@@ -222,7 +222,7 @@ GUIDES["sports-betting-bonuses"] = dict(
 <p class="terms">Offers can vary by country. The offer shown on the sportsbook's own sign-up page always applies.</p>
 
 <h2>Stake – biggest sports deposit bonus</h2>
-<p>Stake's welcome offer comes in a sports version: a 200% match on your first deposit, from $10. The catch is 40x wagering, and only bets up to 1% of your deposit count towards it – so the bonus suits bettors who place many small bets rather than a few big ones.</p>
+<p>Stake's welcome offer comes in a sports version: a 200% match on your first deposit, from $10. The catch is 40x wagering on deposit plus bonus, and only bets up to 1% of your deposit count towards it – so the bonus suits bettors who place many small bets rather than a few big ones.</p>
 """ + box("stake") + f"""
 <h2>Gamdom – best for sports bettors who hate wagering</h2>
 <p>Gamdom skips the deposit match and gives 15% instant rakeback for your first 7 days. It counts on sports and esports bets as well as casino games, and there's no wagering, so what you get back is yours. Activate it soon after signing up – the window is short.</p>
@@ -242,7 +242,7 @@ GUIDES["sports-betting-bonuses"] = dict(
 <li><b>No-wagering alternatives:</b> rakeback and cashback give less up front but are usually withdrawable straight away.</li>
 </ul>
 <div class="note"><b>Bet responsibly.</b> A bonus never changes the odds in your favour. Set a budget before you start and don't chase losses.</div>""",
- faq=[("Which crypto sportsbook has the best welcome bonus?","Stake has the biggest sports deposit bonus (200%), but with 40x wagering. Gamdom's 15% rakeback is smaller but has no wagering."),
+ faq=[("Which crypto sportsbook has the best welcome bonus?","Stake has the biggest sports deposit bonus (200%), but with 40x wagering on deposit plus bonus. Gamdom's 15% rakeback is smaller but has no wagering."),
       ("Can I use a casino bonus for sports betting?","It depends on the site. Stake has a sports version of its welcome offer, and Gamdom's rakeback works on sports bets. Shuffle's sports and casino bonuses are separate."),
       ("Does Roobet have a sports welcome bonus?","Roobet doesn't currently have a dedicated sports welcome offer. Its sportsbook promos are mainly bet insurance and odds boosts."),
       ("What are minimum odds on a betting bonus?","Many sportsbooks only count bets above a certain price, often around 1.30, towards the bonus wagering requirement.")])

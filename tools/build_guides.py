@@ -6,7 +6,7 @@ OUT = sys.argv[1]
 LOGO_SVG = '<svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><path d="M2 2h30v6a4 4 0 0 0 0 8v6H2v-6a4 4 0 0 0 0-8z" fill="#FFD84D" stroke="#17213A" stroke-width="2.2" stroke-linejoin="round"/><path d="M23 4v16" stroke="#17213A" stroke-width="2" stroke-dasharray="2.5 2.5"/></svg>'
 
 C = {
- "stake":  dict(name="Stake",  code="BONUSVAULT", copy="BONUSVAULT", url="/go/stake", big="200%", offer="First deposit bonus", terms="New accounts. From $10. 40× wagering. 18+."),
+ "stake":  dict(name="Stake",  code="BONUSVAULT", copy="BONUSVAULT", url="/go/stake", big="200%", offer="First deposit bonus", terms="New accounts. From $10. 40× on deposit + bonus. KYC level 2 first. 18+."),
  "shuffle":dict(name="Shuffle",code="BONUSVAULT", copy="BONUSVAULT", url="/go/shuffle", big="200%", offer="First deposit match", terms="New accounts. From $100. 40× on deposit + bonus. KYC level 1 first. 18+."),
  "gamdom": dict(name="Gamdom", code="dreambig",   copy="dreambig",   url="/go/gamdom",   big="15% <small>rakeback</small>", offer="Instant rakeback for 7 days", terms="New accounts. 15% rakeback for 7 days. No wagering. 18+."),
  "roobet": dict(name="Roobet", code="vaulrbonus", copy="vaulrbonus", url="/go/roobet", big="20% <small>cashback</small>", offer="Cashback on your first 7 days", terms="New accounts. From $5. Max $200/day, $1,400 total. No wagering. 18+."),
@@ -146,7 +146,7 @@ GUIDES["no-wagering-casino-bonuses"] = dict(
 # 3 Stake vs Roobet
 rows = trow(["","Stake","Roobet"], head=True) + \
  trow(["Welcome offer","200% first deposit bonus","20% cashback for 7 days"]) + \
- trow(["Wagering","40x","None on cashback"]) + \
+ trow(["Wagering","40x on deposit + bonus","None on cashback"]) + \
  trow(["Minimum deposit","$10","$5"]) + \
  trow(["Code","BONUSVAULT","VAULRBONUS"]) + \
  trow(["Licence","Curaçao","Curaçao"]) + \
@@ -159,7 +159,7 @@ GUIDES["stake-vs-roobet"] = dict(
  lead="Stake and Roobet are two of the best-known crypto casinos, but their welcome offers work very differently. Here's a side-by-side comparison to help you pick.",
  body=CMP_CSS + f"""<h2>Side-by-side</h2><table class="cmp">{rows}</table>
 <h2>Welcome offer</h2>
-<p>Stake gives a 200% match on your first deposit – a much bigger starting balance – but the bonus has 40x wagering. Roobet instead returns 20% of your losses as cashback during your first 7 days, with no wagering, capped at $200 per day and $1,400 in total.</p>
+<p>Stake gives a 200% match on your first deposit – a much bigger starting balance – but 40x wagering applies to your deposit plus the bonus. Roobet instead returns 20% of your losses as cashback during your first 7 days, with no wagering, capped at $200 per day and $1,400 in total.</p>
 <h2>Number of games</h2>
 <p>Roobet has the bigger game library. Independent reviews in 2026 list Roobet at 5,000+ games and Stake at around 3,000–3,500. Stake makes up for it with a larger range of in-house Originals such as Crash, Mines, Plinko, Dice and Limbo. If slot variety matters most, Roobet has the edge; if you mostly play Originals or bet on sports, Stake does.</p>
 <h2>Rakeback and VIP</h2>
@@ -170,7 +170,7 @@ GUIDES["stake-vs-roobet"] = dict(
 <p><b>Pick Stake</b> if you want the largest bonus up front and a huge sportsbook. <b>Pick Roobet</b> if you prefer simple, no-wagering cashback and a low $5 minimum deposit.</p>
 {box("stake")}{box("roobet")}""",
  faq=[("Is Stake or Roobet better?","Stake offers a bigger deposit bonus and a very large sportsbook. Roobet offers no-wagering cashback and a lower minimum deposit. The better choice depends on how you play."),
-      ("Which has the better welcome bonus, Stake or Roobet?","Stake's 200% match is larger but has 40x wagering. Roobet's 20% cashback is smaller but has no wagering."),
+      ("Which has the better welcome bonus, Stake or Roobet?","Stake's 200% match is larger but has 40x wagering on deposit plus bonus. Roobet's 20% cashback is smaller but has no wagering."),
       ("Does Roobet have more games than Stake?","Yes. Reviews in 2026 list Roobet at 5,000+ games and Stake at around 3,000–3,500, while Stake has more in-house Originals."),
       ("Can I use both Stake and Roobet?","Yes, if both are available in your country you can open an account at each and claim both welcome offers.")])
 
@@ -178,23 +178,25 @@ GUIDES["stake-vs-roobet"] = dict(
 rows = trow(["","Stake","Shuffle"], head=True) + \
  trow(["Welcome offer","200% first deposit bonus","200% first deposit match"]) + \
  trow(["Minimum deposit","$10","$100"]) + \
- trow(["Wagering","40x","40x on deposit + bonus"]) + \
- trow(["KYC before bonus","No (level-based)","Yes, level 1"]) + \
+ trow(["Wagering","40x on deposit + bonus","40x on deposit + bonus"]) + \
+ trow(["Max bet while wagering","1% of deposit","See Shuffle terms"]) + \
+ trow(["KYC before bonus","Yes, level 2","Yes, level 1"]) + \
+ trow(["How the bonus is added","Live support after deposit","Live support after deposit, before first bet"]) + \
  trow(["Code","BONUSVAULT","BONUSVAULT"]) + \
  trow(["Licence","Curaçao","Curaçao"]) + \
  trow(["Sportsbook","Yes","Yes"])
 GUIDES["stake-vs-shuffle"] = dict(
- title="Stake vs Shuffle (2026) – Bonus, Wagering &amp; KYC Compared",
+ title="Stake vs Shuffle ({{MONTH}}) – Bonus, Wagering &amp; KYC Compared",
  desc="Stake vs Shuffle: both offer a 200% welcome bonus, but minimum deposit, wagering and KYC differ. Full comparison and codes – updated {{MONTH}}.",
  h1="Stake vs <em>Shuffle</em>", crumb="Stake vs Shuffle",
  lead="Stake and Shuffle both advertise a 200% welcome bonus, so the details decide which one is better for you. Here's how they compare.",
  body=CMP_CSS + f"""<h2>Side-by-side</h2><table class="cmp">{rows}</table>
 <h2>Welcome offer details</h2>
-<p>Both sites match your first deposit by 200%. The biggest difference is the minimum deposit: Stake's offer starts at $10, while Shuffle requires at least $100. Shuffle's 40x wagering is calculated on the deposit plus bonus combined, and you need to complete KYC level 1 before the bonus is applied.</p>
+<p>Both sites match your first deposit by 200% and both apply 40x wagering to the deposit plus the bonus – so a $100 deposit means $12,000 in qualifying bets at either. The real differences are the minimum deposit ($10 at Stake, $100 at Shuffle) and verification: Stake asks for KYC level 2 before adding the bonus, Shuffle level 1. At both, the bonus is added by live support after your deposit – at Shuffle you must ask before your first bet. Stake also caps each qualifying bet at 1% of your deposit.</p>
 <h2>Verdict</h2>
-<p><b>Pick Stake</b> for a lower minimum deposit and a quicker start. <b>Pick Shuffle</b> if you plan to deposit $100 or more anyway and don't mind verifying first.</p>
+<p><b>Pick Stake</b> for a lower minimum deposit and a quicker start. <b>Pick Shuffle</b> if you plan to deposit $100 or more anyway and prefer lighter verification (level 1).</p>
 {box("stake")}{box("shuffle")}""",
- faq=[("Do Stake and Shuffle have the same bonus?","Both offer a 200% first deposit match, but Shuffle requires a $100 minimum deposit and KYC level 1 first, while Stake's starts at $10."),
+ faq=[("Do Stake and Shuffle have the same bonus?","Both offer a 200% first deposit match with 40x wagering on deposit plus bonus. Stake starts at $10 and needs KYC level 2; Shuffle starts at $100 and needs KYC level 1."),
       ("Which is better for small deposits, Stake or Shuffle?","Stake, because its welcome offer starts from a $10 deposit compared with $100 at Shuffle."),
       ("Can I use the same code at Stake and Shuffle?","Yes, our code BONUSVAULT works at both.")])
 
@@ -243,6 +245,7 @@ exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"new_guides.py
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"stake_pages.py")).read())
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"highroller_page.py")).read())
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"claim_pages.py")).read())
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"batch2_pages.py")).read())
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"trust_pages.py")).read())
 
 GUIDE_TITLES = {

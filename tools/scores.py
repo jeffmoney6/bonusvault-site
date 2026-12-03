@@ -14,7 +14,7 @@ SCORES = {
     "shuffle": {"value": 8,  "terms": 5,  "range": 9,  "kyc": 5, "licence": 9},
 }
 NOTES = {
-    "stake":   "Largest welcome match (200% from $10) and a huge sportsbook; 40x wagering pulls the terms score down.",
+    "stake":   "Largest welcome match (200% from $10) and a huge sportsbook; 40x wagering on deposit + bonus pulls the terms score down.",
     "gamdom":  "No-wagering rakeback and strong esports coverage; Anjouan licence has lighter oversight.",
     "roobet":  "No-wagering cashback with a $5 minimum deposit; cashback is capped per day.",
     "shuffle": "Big 200% match with a named, licensed operator; $100 minimum and KYC before the bonus lower the score.",

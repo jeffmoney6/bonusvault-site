@@ -14,7 +14,7 @@ _VIP_ROWS = trow(["VIP level", "Total wagered", "What unlocks"], head=True) + \
   trow(["Diamond", "$25M+", "Customised benefits"])
 
 STAKE_WEEKLY_CALC = CALC_CSS + """
-<style>.res4{grid-template-columns:repeat(3,1fr)}.calc .hint{font-size:13px;color:var(--muted);margin-top:4px}
+<style>.res4{grid-template-columns:repeat(3,1fr)}@media(max-width:640px){.res4{grid-template-columns:1fr}}.calc .hint{font-size:13px;color:var(--muted);margin-top:4px}
 .calc fieldset{border:2px dashed var(--ink);border-radius:6px;padding:14px;margin-top:16px}
 .calc legend{font-weight:700;padding:0 6px}#sw-msg{margin-top:12px;font-weight:600}</style>
 <div class="calc">
@@ -154,9 +154,9 @@ GUIDES["where-to-enter-stake-promo-code"] = dict(
 <ol class="list">
 <li>Make your first deposit (from $10).</li>
 <li>Open live chat and ask for the welcome bonus – say whether you want the casino or sports version.</li>
-<li>Support may ask you to complete identity verification first.</li>
+<li>Stake asks for KYC level 2 before adding the bonus.</li>
 </ol>
-<p>The bonus has 40x wagering. Our <a href="../wagering-calculator/">wagering calculator</a> shows what that means for your deposit.</p>
+<p>The bonus has 40x wagering on your deposit plus the bonus, and each bet counts only up to 1% of your deposit – see <a href="../stake-welcome-bonus-explained/">Stake welcome bonus explained</a>. Our <a href="../wagering-calculator/">wagering calculator</a> shows what that means for your deposit.</p>
 <h2>Code didn't work?</h2>
 <ul class="list">
 <li><b>More than 24 hours since sign-up:</b> the code can't be added anymore. Contact live chat if you entered it at sign-up and it didn't apply.</li>

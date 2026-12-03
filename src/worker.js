@@ -10,7 +10,9 @@ const CASINO_BLOCKED = {
   stake: new Set([
     "US", "GB", "AU", "BR", "DE", "FR", "IT", "ES", "NL", "DK", "PT", "BE", "AT",
     "CZ", "CY", "GR", "BY", "LT", "RS", "SK", "CH", "CW",
-    "CN", "IQ", "IL", "PK", "PH"
+    "CN", "IQ", "IL", "PK", "PH",
+    // Stake runs separate locally licensed sites here (stake.mx, stake.com.co, stake.pe, Argentina), so stake.com is restricted.
+    "MX", "CO", "PE", "AR"
   ]),
   shuffle: new Set([
     "US", "GB", "AU", "DE", "NL", "PT", "ES", "SG", "CY", "CW", "KY", "VG"
@@ -27,6 +29,9 @@ const CASINO_BLOCKED = {
 };
 // Ontario (Canada) is restricted by Stake, Shuffle and Roobet.
 const ONTARIO_BLOCKED = new Set(["stake", "shuffle", "roobet"]);
+// Alberta opened a regulated iGaming market on 13 July 2026 (grey-market cut-off 13 October 2026).
+// Stake moved Albertans to its locally licensed Stake Canada site; treat Alberta as closed for all four.
+const ALBERTA_BLOCKED = new Set(["stake", "shuffle", "gamdom", "roobet"]);
 
 const CASINOS = Object.keys(CASINO_BLOCKED);
 // Affiliate links. Pages link to /go/<casino>; the Worker counts the click and redirects.
@@ -36,7 +41,7 @@ const GO = {
   gamdom: "https://gamdom.com/r/dreambig",
   roobet: "https://roobet.com/?ref=vaulrbonus"
 };
-const GUIDE_NEEDS = {"stake-vs-roobet": ["stake", "roobet"], "stake-vs-shuffle": ["stake", "shuffle"], "no-wagering-casino-bonuses": ["gamdom", "roobet"], "rakeback-explained": ["gamdom"], "cs2-esports-betting-crypto": ["gamdom", "stake"], "stake-weekly-bonus-calculator": ["stake"], "stake-promo-code-existing-users": ["stake"], "where-to-enter-stake-promo-code": ["stake"], "how-to-claim-gamdom-bonus": ["gamdom"], "how-to-claim-roobet-bonus": ["roobet"], "how-to-claim-shuffle-bonus": ["shuffle"]};
+const GUIDE_NEEDS = {"stake-vs-roobet": ["stake", "roobet"], "stake-vs-shuffle": ["stake", "shuffle"], "no-wagering-casino-bonuses": ["gamdom", "roobet"], "rakeback-explained": ["gamdom"], "cs2-esports-betting-crypto": ["gamdom", "stake"], "stake-weekly-bonus-calculator": ["stake"], "stake-promo-code-existing-users": ["stake"], "where-to-enter-stake-promo-code": ["stake"], "how-to-claim-gamdom-bonus": ["gamdom"], "how-to-claim-roobet-bonus": ["roobet"], "how-to-claim-shuffle-bonus": ["shuffle"], "gamdom-rakeback-calculator": ["gamdom"], "stake-welcome-bonus-explained": ["stake"], "is-stake-legit": ["stake"], "roobet-cashback": ["roobet"], "stake-shuffle-minimum-deposit": ["stake", "shuffle"], "stake-promo-code-canada": ["stake"]};
 
 const BLOCK_PAGE = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -64,7 +69,8 @@ function allowedCasinos(cf) {
   const country = cf && cf.country;
   if (!country || ALWAYS_BLOCKED.has(country)) return [];
   const ontario = country === "CA" && cf.regionCode === "ON";
-  return CASINOS.filter(c => !CASINO_BLOCKED[c].has(country) && !(ontario && ONTARIO_BLOCKED.has(c)));
+  const alberta = country === "CA" && cf.regionCode === "AB";
+  return CASINOS.filter(c => !CASINO_BLOCKED[c].has(country) && !(ontario && ONTARIO_BLOCKED.has(c)) && !(alberta && ALBERTA_BLOCKED.has(c)));
 }
 
 export default {

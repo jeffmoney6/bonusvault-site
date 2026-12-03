@@ -5,7 +5,7 @@
 _HR_ROWS = trow(["", "Stake", "Gamdom", "Roobet", "Shuffle"], head=True) + \
   trow(["BonusVault score", "8.3", "8.2", "8.1", "7.1"]) + \
   trow(["Max crypto withdrawal", "No published maximum", "No published maximum", "Not published as one cap – reviews list up to $200k per crypto withdrawal", "Not published"]) + \
-  trow(["Welcome offer for big deposits", "200% match, 40x wagering", "15% rakeback for 7 days, no wagering", "20% cashback for 7 days, max $1,400, no wagering", "200% match, min. $100, 40x on deposit + bonus"]) + \
+  trow(["Welcome offer for big deposits", "200% match, 40x on deposit + bonus", "15% rakeback for 7 days, no wagering", "20% cashback for 7 days, max $1,400, no wagering", "200% match, min. $100, 40x on deposit + bonus"]) + \
   trow(["VIP entry", "Bronze at $10,000 wagered", "Automatic rewards levels; VIP club by invite", "RooWards for everyone; VIP invites from higher tiers", "Automatic, points-based levels"]) + \
   trow(["VIP host", "From Platinum IV ($2.5M wagered)", "At top levels / VIP club", "In the VIP club", "At higher levels"]) + \
   trow(["Reloads", "From Platinum ($250k wagered)", "Via VIP club", "Via VIP club", "Via VIP levels"]) + \
@@ -22,7 +22,7 @@ GUIDES["best-crypto-casino-high-rollers"] = dict(
 
 <h2>1. Stake – best overall for high rollers</h2>
 <p>Stake doesn't publish a maximum for crypto withdrawals, and it has the most transparent VIP ladder of the four. Rakeback, a weekly boost and a monthly bonus start at Bronze ($10,000 wagered), daily reloads arrive at Platinum ($250,000) and a dedicated VIP host from Platinum IV ($2.5M). Very large withdrawals can trigger extra identity checks, so verify your account before you play big.</p>
-<p>On a big deposit, the 200% match comes with 40x wagering, which is a lot of play. Many high rollers skip the match and rely on rakeback and VIP rewards instead. Estimate yours with the <a href="../stake-weekly-bonus-calculator/">Stake weekly bonus calculator</a>.</p>
+<p>On a big deposit, the 200% match comes with 40x wagering on deposit plus bonus – 120 times your deposit – and each qualifying bet is capped at 1% of the deposit, which is a lot of play. Many high rollers skip the match and rely on rakeback and VIP rewards instead. Estimate yours with the <a href="../stake-weekly-bonus-calculator/">Stake weekly bonus calculator</a>.</p>
 {box("stake")}
 
 <h2>2. Gamdom – best no-wagering value</h2>
@@ -40,7 +40,7 @@ GUIDES["best-crypto-casino-high-rollers"] = dict(
 <h2>What actually matters for high rollers</h2>
 <ul class="list">
 <li><b>Withdrawal limits beat bonus size.</b> A huge match is worthless if you can only cash out a small amount per day.</li>
-<li><b>Wagering scales with your deposit.</b> 40x on a $5,000 bonus means $200,000 in bets. Use our <a href="../wagering-calculator/">wagering calculator</a> before you accept a match.</li>
+<li><b>Wagering scales with your deposit.</b> 40x on a $2,500 deposit plus a $5,000 bonus means $300,000 in bets. Use our <a href="../wagering-calculator/">wagering calculator</a> before you accept a match.</li>
 <li><b>No-wagering rakeback and cashback</b> are often worth more on big stakes than a deposit match – see <a href="../rakeback-explained/">rakeback explained</a>.</li>
 <li><b>Verify early.</b> Large deposits and withdrawals can trigger KYC and source-of-funds checks, even at crypto casinos. See our <a href="../crypto-casino-kyc/">KYC guide</a>.</li>
 </ul>

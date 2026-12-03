@@ -7,8 +7,8 @@ g = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "gui
 
 CASINOS = {
  "stake": dict(name="Stake", best="Best overall", big="200%", unit="deposit bonus", sub="First deposit, from $10",
-   terms="New accounts. From $10. 40× wagering. 18+.", code="BONUSVAULT", copy="BONUSVAULT",
-   url="/go/stake", facts=[("Wagering","40x"),("Min. deposit","$10"),("KYC","Level-based")],
+   terms="New accounts. From $10. 40× on deposit + bonus. KYC level 2 first. 18+.", code="BONUSVAULT", copy="BONUSVAULT",
+   url="/go/stake", facts=[("Wagering","40x dep. + bonus"),("Min. deposit","$10"),("KYC","Level 2 for bonus")],
    about="Huge sportsbook and casino in one account, 20+ coins.", tags="sports lowdep"),
  "gamdom": dict(name="Gamdom", best="Best rakeback", big="15%", unit="rakeback", sub="Instant, for your first 7 days",
    terms="New accounts. 15% rakeback for 7 days. No wagering. 18+.", code="dreambig", copy="dreambig",
