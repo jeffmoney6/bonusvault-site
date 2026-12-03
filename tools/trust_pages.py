@@ -95,6 +95,7 @@ GUIDES["privacy-policy"] = dict(
 <li><b>Country detection:</b> our hosting provider Cloudflare reads your IP address to work out which country you're in, so we only show casinos that accept players there. We don't store your IP address.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which doesn't use cookies and doesn't track you across sites. It gives us totals such as page views, referring sites, countries and device types.</li>
 <li><b>Fonts:</b> our fonts load from Google Fonts, so your browser connects to Google's servers, which see your IP address. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</li>
+<li><b>Casino link clicks:</b> casino buttons go through a short link on our site (for example /go/stake). We count how many times each casino link is clicked per day – only the casino name, the date and a number. We don't store your IP address, use cookies or create any profile.</li>
 <li><b>Email:</b> if you email us, we use your message and address only to reply.</li>
 </ul>
 <h2>Cookies</h2>
@@ -103,7 +104,8 @@ GUIDES["privacy-policy"] = dict(
 <p>Depending on where you live, you may have the right to access, correct or delete personal data about you. Since we don't keep visitor profiles, there's usually nothing stored – but email us and we'll check.</p>
 <h2>Changes</h2>
 <p>We'll update this page if anything changes. The date at the top shows the latest version.</p>""",
- faq=[("Does BonusVault use cookies?","No, BonusVault sets no cookies of its own. Casinos you visit through our links use their own cookies."),
+ faq=[("Does BonusVault track which casino I click?","We count clicks per casino per day as a single number. No IP address, cookies or personal data are stored."),
+      ("Does BonusVault use cookies?","No, BonusVault sets no cookies of its own. Casinos you visit through our links use their own cookies."),
       ("Does BonusVault store my IP address?","No. Cloudflare uses it to detect your country when the page loads, but we don't store it.")])
 
 GUIDES["contact"] = dict(

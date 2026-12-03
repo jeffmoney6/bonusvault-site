@@ -41,27 +41,27 @@
 <p>Stake's welcome offer comes in a sports version: a 200% match on your first deposit, from $10. The catch is 40x wagering, and only bets up to 1% of your deposit count towards it – so the bonus suits bettors who place many small bets rather than a few big ones.</p>
 <div class="box" data-casino="stake">
   <div><div class="label" style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;font-weight:600">Stake</div>
-    <div class="big">200%</div><div class="offer-l">First deposit bonus</div><div class="terms">40x wagering. Min. deposit $10. 18+.</div></div>
+    <div class="big">200%</div><div class="offer-l">First deposit bonus</div><div class="terms">New accounts. From $10. 40× wagering. 18+.</div></div>
   <div class="cta"><div class="code">Code <b>BONUSVAULT</b><button class="copy" data-code="BONUSVAULT">COPY</button></div>
-    <a class="btn" href="https://stake.com/?c=BONUSVAULT" target="_blank" rel="sponsored nofollow noopener">Claim Stake bonus</a>
+    <a class="btn go-copy" href="/go/stake" data-code="BONUSVAULT" data-name="Stake" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to Stake</a>
     <a href="../stake/" style="text-align:center;font-size:13px;text-decoration:none">Full Stake code guide</a></div>
 </div>
 <h2>Gamdom – best for sports bettors who hate wagering</h2>
 <p>Gamdom skips the deposit match and gives 15% instant rakeback for your first 7 days. It counts on sports and esports bets as well as casino games, and there's no wagering, so what you get back is yours. Activate it soon after signing up – the window is short.</p>
 <div class="box" data-casino="gamdom">
   <div><div class="label" style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;font-weight:600">Gamdom</div>
-    <div class="big">15% <small>rakeback</small></div><div class="offer-l">Instant rakeback for 7 days</div><div class="terms">No wagering on rakeback. 18+.</div></div>
-  <div class="cta"><div class="code">Code <b>DREAMBIG</b><button class="copy" data-code="dreambig">COPY</button></div>
-    <a class="btn" href="https://gamdom.com/r/dreambig" target="_blank" rel="sponsored nofollow noopener">Claim Gamdom bonus</a>
+    <div class="big">15% <small>rakeback</small></div><div class="offer-l">Instant rakeback for 7 days</div><div class="terms">New accounts. 15% rakeback for 7 days. No wagering. 18+.</div></div>
+  <div class="cta"><div class="code">Code <b>dreambig</b><button class="copy" data-code="dreambig">COPY</button></div>
+    <a class="btn go-copy" href="/go/gamdom" data-code="dreambig" data-name="Gamdom" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to Gamdom</a>
     <a href="../gamdom/" style="text-align:center;font-size:13px;text-decoration:none">Full Gamdom code guide</a></div>
 </div>
 <h2>Shuffle – separate sports bonus</h2>
 <p>Shuffle offers a deposit match that you pick as either a sports or a casino bonus – they can't be combined. Wagering and minimum odds differ between regions, so read the bonus terms on Shuffle before you deposit.</p>
 <div class="box" data-casino="shuffle">
   <div><div class="label" style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;font-weight:600">Shuffle</div>
-    <div class="big">200%</div><div class="offer-l">First deposit match</div><div class="terms">Min. deposit $100. 40x wagering on deposit + bonus. KYC level 1 first. 18+.</div></div>
+    <div class="big">200%</div><div class="offer-l">First deposit match</div><div class="terms">New accounts. From $100. 40× on deposit + bonus. KYC level 1 first. 18+.</div></div>
   <div class="cta"><div class="code">Code <b>BONUSVAULT</b><button class="copy" data-code="BONUSVAULT">COPY</button></div>
-    <a class="btn" href="https://shuffle.com?r=BONUSVAULT" target="_blank" rel="sponsored nofollow noopener">Claim Shuffle bonus</a>
+    <a class="btn go-copy" href="/go/shuffle" data-code="BONUSVAULT" data-name="Shuffle" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to Shuffle</a>
     <a href="../shuffle/" style="text-align:center;font-size:13px;text-decoration:none">Full Shuffle code guide</a></div>
 </div>
 <h2>Roobet – no sports welcome bonus</h2>
@@ -89,6 +89,7 @@
 </div></footer>
 <div class="toast" id="toast">Code copied</div>
 <script>
+document.querySelectorAll('.go-copy').forEach(function(a){a.addEventListener('click',function(){var c=a.getAttribute('data-code'),n=a.getAttribute('data-name'),t=document.getElementById('toast');try{navigator.clipboard.writeText(c)}catch(e){}a.textContent='Code copied – continue to '+n;if(t){t.textContent='Code '+c+' copied';t.classList.add('show');setTimeout(function(){t.classList.remove('show')},2200)}})});
 document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){var code=b.getAttribute('data-code');var t=document.getElementById('toast');function done(){t.textContent='Code '+code.toUpperCase()+' copied';t.classList.add('show');setTimeout(function(){t.classList.remove('show')},1600)}try{navigator.clipboard.writeText(code).then(done,done)}catch(e){done()}})});
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4934c7cfb1ab488e8a4f767b491674e8"}'></script><!-- End Cloudflare Web Analytics -->

@@ -99,6 +99,7 @@
 </div></footer>
 <div class="toast" id="toast">Code copied</div>
 <script>
+document.querySelectorAll('.go-copy').forEach(function(a){a.addEventListener('click',function(){var c=a.getAttribute('data-code'),n=a.getAttribute('data-name'),t=document.getElementById('toast');try{navigator.clipboard.writeText(c)}catch(e){}a.textContent='Code copied – continue to '+n;if(t){t.textContent='Code '+c+' copied';t.classList.add('show');setTimeout(function(){t.classList.remove('show')},2200)}})});
 document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){var code=b.getAttribute('data-code');var t=document.getElementById('toast');function done(){t.textContent='Code '+code.toUpperCase()+' copied';t.classList.add('show');setTimeout(function(){t.classList.remove('show')},1600)}try{navigator.clipboard.writeText(code).then(done,done)}catch(e){done()}})});
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4934c7cfb1ab488e8a4f767b491674e8"}'></script><!-- End Cloudflare Web Analytics -->

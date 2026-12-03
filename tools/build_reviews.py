@@ -126,12 +126,12 @@ LOGO_SVG = '<svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><
 CASINOS = [
  dict(
   slug="stake", name="Stake", code="BONUSVAULT", copy="BONUSVAULT",
-  url="https://stake.com/?c=BONUSVAULT",
+  url="/go/stake",
   title="Stake Promo Code BONUSVAULT ({{MONTH}}) – 200% Welcome Bonus",
   desc="Use Stake promo code BONUSVAULT to unlock a 200% first deposit bonus. How to claim it, wagering terms, KYC rules, licence and FAQ – updated {{MONTH}}.",
   h1='Stake Promo Code: <em>BONUSVAULT</em>',
   lead="Enter the Stake promo code <b>BONUSVAULT</b> when you register to unlock Stake's 200% first deposit bonus. Below you'll find exactly how to claim it, what the wagering terms mean and what to know about KYC before you deposit.",
-  big='200%', offer="First deposit bonus", terms="40x wagering. Min. deposit $10. New accounts only. 18+.",
+  big='200%', offer="First deposit bonus", terms="New accounts. From $10. 40× wagering. 18+.",
   facts=[("Promo code","BONUSVAULT"),("Welcome offer","200% first deposit bonus"),("Wagering","40x"),("Minimum deposit","$10"),("Products","Casino, live casino, sportsbook"),("Licence","Curaçao (OGL/2024/1451/0918)"),("KYC","Level-based verification")],
   about=["Stake is one of the largest crypto casinos and sportsbooks in the world. It combines thousands of slots and live dealer tables with a full sportsbook covering football, tennis, basketball, esports and much more, all under one account.",
          "The site is built around crypto payments, with Bitcoin, Ethereum, USDT, Litecoin and many other coins supported for deposits and withdrawals. Stake operates under a Curaçao gaming licence."],
@@ -152,12 +152,12 @@ CASINOS = [
  ),
  dict(
   slug="shuffle", name="Shuffle", code="BONUSVAULT", copy="BONUSVAULT",
-  url="https://shuffle.com?r=BONUSVAULT",
+  url="/go/shuffle",
   title="Shuffle Referral Code BONUSVAULT ({{MONTH}}) – 200% Deposit Bonus",
   desc="Shuffle referral code BONUSVAULT unlocks a 200% first deposit match. Minimum deposit, 40x wagering, KYC steps and FAQ explained – updated {{MONTH}}.",
   h1='Shuffle Referral Code: <em>BONUSVAULT</em>',
   lead="Sign up with the Shuffle referral code <b>BONUSVAULT</b> to claim a 200% match on your first deposit. Here's how the offer works, the terms that matter, and what verification you'll need to complete first.",
-  big='200%', offer="First deposit match", terms="Min. deposit $100. 40x wagering on deposit + bonus. KYC level 1 required. 18+.",
+  big='200%', offer="First deposit match", terms="New accounts. From $100. 40× on deposit + bonus. KYC level 1 first. 18+.",
   facts=[("Referral code","BONUSVAULT"),("Welcome offer","200% first deposit match"),("Minimum deposit","$100"),("Wagering","40x deposit + bonus"),("Products","Casino, live casino, sportsbook"),("Operator","Natural Nine B.V."),("Licence","Curaçao (OGL/2024/1337/0628)"),("KYC","Level 1 required before bonus")],
   about=["Shuffle is a crypto-first casino and sportsbook known for fast crypto payments and a clean, modern site. It offers slots, live dealer games and in-house originals alongside a sportsbook with a wide range of markets.",
          "Shuffle is operated by Natural Nine B.V. and licensed in Curaçao. Deposits and withdrawals are made mainly in cryptocurrencies."],
@@ -175,13 +175,13 @@ CASINOS = [
        ("Can I use a VPN on Shuffle?","No. Shuffle's terms prohibit VPN use, and accounts from restricted countries can be closed.")],
  ),
  dict(
-  slug="gamdom", name="Gamdom", code="DREAMBIG", copy="dreambig",
-  url="https://gamdom.com/r/dreambig",
+  slug="gamdom", name="Gamdom", code="dreambig", copy="dreambig",
+  url="/go/gamdom",
   title="Gamdom Promo Code DREAMBIG ({{MONTH}}) – 15% Instant Rakeback",
   desc="Gamdom promo code DREAMBIG gives new players 15% instant rakeback for 7 days with no wagering. How to claim, terms, KYC and FAQ – updated {{MONTH}}.",
   h1='Gamdom Promo Code: <em>DREAMBIG</em>',
   lead="Join Gamdom with the promo code <b>DREAMBIG</b> and get 15% instant rakeback on your bets for your first 7 days – with no wagering requirement. Here's how it works and how to make the most of it.",
-  big='15% <small>rakeback</small>', offer="Instant rakeback for 7 days", terms="No wagering on rakeback. Claim soon after sign-up. New accounts only. 18+.",
+  big='15% <small>rakeback</small>', offer="Instant rakeback for 7 days", terms="New accounts. 15% rakeback for 7 days. No wagering. 18+.",
   facts=[("Promo code","DREAMBIG"),("Welcome offer","15% instant rakeback for 7 days"),("Wagering","None on rakeback"),("Products","Casino, sportsbook, esports"),("Founded","2016"),("Licence","Anjouan"),("KYC","On request")],
   about=["Gamdom has been running since 2016 and is especially popular with esports and CS2 fans. Alongside the casino it offers a sportsbook with both traditional sports and a strong esports selection.",
          "Instead of a classic deposit match, Gamdom's welcome offer gives you a share of the house edge back on every bet you place. Gamdom operates under an Anjouan licence."],
@@ -199,13 +199,13 @@ CASINOS = [
        ("Is Gamdom good for esports betting?","Yes. Gamdom is known for its esports and CS2 betting markets alongside regular sports.")],
  ),
  dict(
-  slug="roobet", name="Roobet", code="VAULRBONUS", copy="vaulrbonus",
-  url="https://roobet.com/?ref=vaulrbonus",
+  slug="roobet", name="Roobet", code="vaulrbonus", copy="vaulrbonus",
+  url="/go/roobet",
   title="Roobet Promo Code ({{MONTH}}): VAULRBONUS – 20% Cashback, No Wagering",
   desc="Roobet promo code VAULRBONUS gives new players 20% cashback for 7 days with no wagering. Plus: is there a Roobet no deposit code or a code for existing users? Honest answers and FAQ.",
   h1='Roobet Promo Code: <em>VAULRBONUS</em>',
   lead="Sign up at Roobet with the promo code <b>VAULRBONUS</b> and collect 20% cashback during your first 7 days. Below: how to claim it, the limits, and what else Roobet offers new players.",
-  big='20% <small>cashback</small>', offer="Cashback on your first 7 days", terms="Offer varies by region. Daily and total caps apply. New accounts only. 18+.",
+  big='20% <small>cashback</small>', offer="Cashback on your first 7 days", terms="New accounts. From $5. Max $200/day, $1,400 total. No wagering. 18+.",
   facts=[("Promo code","VAULRBONUS"),("Welcome offer","20% cashback for 7 days"),("Limits","Up to $200 per day, $1,400 total"),("Minimum deposit","$5"),("Wagering","None on cashback"),("Products","Casino, sportsbook"),("Launched","2019"),("Licence","Curaçao")],
   about=["Roobet launched in 2019 and has grown into one of the best-known crypto casinos, with thousands of slots, live casino games, in-house originals and a sportsbook.",
          "Beyond the welcome offer, Roobet runs regular weekly raffles and a RooWards program that gives rakeback-style rewards based on how much you play."],
@@ -245,7 +245,7 @@ def page(c):
     scorebox = f'<div class="scorebox"><div class="scorebig"><b>{total(c["slug"])}</b><span>BonusVault score / 10</span></div><div><div class="bars">{bars}</div><p class="terms" style="margin-top:10px">{NOTES[c["slug"]]} <a href="../how-we-rate/">How we rate</a></p></div></div>'
     toc_items = [("glance", f"{n} bonus at a glance"), ("score", "BonusVault score"), ("claim", "How to claim"), ("terms", "Bonus terms explained"), ("about", f"About {n}"), ("proscons", "Pros and cons"), ("kyc", "KYC and verification"), ("countries", "Available countries"), ("faq", "FAQ")]
     toc = '<div class="toc"><b>On this page</b><ol>' + "".join(f'<li><a href="#{a}">{t}</a></li>' for a, t in toc_items) + '</ol></div>'
-    sticky = f'<div class="sticky"><div><b>{n}: {c["offer"]}</b>Code {c["code"]}</div><a class="btn" href="{c["url"]}" target="_blank" rel="sponsored nofollow noopener">Claim</a></div>'
+    sticky = f'<div class="sticky"><div><b>{n}: {c["offer"]}</b>Code {c["code"]}</div><a class="btn go-copy" href="{c["url"]}" data-code="{c["copy"]}" data-name="{n}" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go</a></div>'
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -283,7 +283,7 @@ def page(c):
   </div>
   <div class="cta">
     <div class="code">Code <b>{c["code"]}</b><button class="copy" data-code="{c["copy"]}">COPY</button></div>
-    <a class="btn" href="{c["url"]}" target="_blank" rel="sponsored nofollow noopener">Claim {n} bonus</a>
+    <a class="btn go-copy" href="{c["url"]}" data-code="{c["copy"]}" data-name="{n}" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to {n}</a>
   </div>
 </div>
 
@@ -329,6 +329,7 @@ def page(c):
 {sticky}
 <div class="toast" id="toast">Code copied</div>
 <script>
+document.querySelectorAll('.go-copy').forEach(function(a){{a.addEventListener('click',function(){{var c=a.getAttribute('data-code'),n=a.getAttribute('data-name'),t=document.getElementById('toast');try{{navigator.clipboard.writeText(c)}}catch(e){{}}a.textContent='Code copied – continue to '+n;if(t){{t.textContent='Code '+c+' copied';t.classList.add('show');setTimeout(function(){{t.classList.remove('show')}},2200)}}}})}});
 document.querySelectorAll('.copy').forEach(function(b){{b.addEventListener('click',function(){{var code=b.getAttribute('data-code');var t=document.getElementById('toast');function done(){{t.textContent='Code '+code.toUpperCase()+' copied';t.classList.add('show');setTimeout(function(){{t.classList.remove('show')}},1600)}}try{{navigator.clipboard.writeText(code).then(done,done)}}catch(e){{done()}}}})}});
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "4934c7cfb1ab488e8a4f767b491674e8"}}'></script><!-- End Cloudflare Web Analytics -->

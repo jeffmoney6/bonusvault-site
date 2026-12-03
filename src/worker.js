@@ -29,6 +29,13 @@ const CASINO_BLOCKED = {
 const ONTARIO_BLOCKED = new Set(["stake", "shuffle", "roobet"]);
 
 const CASINOS = Object.keys(CASINO_BLOCKED);
+// Affiliate links. Pages link to /go/<casino>; the Worker counts the click and redirects.
+const GO = {
+  stake: "https://stake.com/?c=BONUSVAULT",
+  shuffle: "https://shuffle.com?r=BONUSVAULT",
+  gamdom: "https://gamdom.com/r/dreambig",
+  roobet: "https://roobet.com/?ref=vaulrbonus"
+};
 const GUIDE_NEEDS = {"stake-vs-roobet": ["stake", "roobet"], "stake-vs-shuffle": ["stake", "shuffle"], "no-wagering-casino-bonuses": ["gamdom", "roobet"], "rakeback-explained": ["gamdom"], "cs2-esports-betting-crypto": ["gamdom", "stake"], "stake-weekly-bonus-calculator": ["stake"], "stake-promo-code-existing-users": ["stake"], "where-to-enter-stake-promo-code": ["stake"]};
 
 const BLOCK_PAGE = `<!DOCTYPE html>
@@ -61,7 +68,7 @@ function allowedCasinos(cf) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     // Move everything to the main domain: old workers.dev address and www -> https://bonusvaultcodes.com
     const MAIN = "bonusvaultcodes.com";
@@ -72,7 +79,7 @@ export default {
     const path = url.pathname;
 
     if (path === "/robots.txt") {
-      return new Response(`User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`, {
+      return new Response(`User-agent: *\nAllow: /\nDisallow: /go/\n\nSitemap: ${origin}/sitemap.xml\n`, {
         headers: { "content-type": "text/plain;charset=UTF-8" }
       });
     }
@@ -91,6 +98,23 @@ export default {
     // Static files (CSS, images) are harmless on their own.
     if (path.startsWith("/assets/")) {
       return env.ASSETS.fetch(request);
+    }
+
+    // /go/<casino>: count the click (casino + day only, no IP, no cookies) and redirect.
+    const go = path.match(/^\/go\/(stake|shuffle|gamdom|roobet)\/?$/);
+    if (go) {
+      const casino = go[1];
+      const noindex = { "x-robots-tag": "noindex, nofollow", "cache-control": "no-store", "referrer-policy": "no-referrer-when-downgrade" };
+      if (isSearchBot(request)) return new Response(null, { status: 302, headers: { location: GO[casino], ...noindex } });
+      if (!allowedCasinos(request.cf).includes(casino)) {
+        return new Response(null, { status: 302, headers: { location: "/", ...noindex } });
+      }
+      if (env.CLICKS) {
+        const key = `clicks:${casino}:${new Date().toISOString().slice(0, 10)}`;
+        const bump = env.CLICKS.get(key).then(v => env.CLICKS.put(key, String((parseInt(v, 10) || 0) + 1)));
+        if (ctx) ctx.waitUntil(bump.catch(() => {})); else await bump.catch(() => {});
+      }
+      return new Response(null, { status: 302, headers: { location: GO[casino], ...noindex } });
     }
 
     if (isSearchBot(request)) {

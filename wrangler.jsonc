@@ -2,9 +2,7 @@
   "name": "bonusvault-site",
   "main": "src/worker.js",
   "compatibility_date": "2026-11-01",
-  "assets": {
-    "directory": "./public",
-    "binding": "ASSETS",
-    "run_worker_first": true
-  }
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
+  // Click counter for /go/<casino> links: one number per casino per day. No IP, no cookies.
+  "kv_namespaces": [{ "binding": "CLICKS", "id": "ac5e9f69a75a4bedbb2b13632b0d7b39" }]
 }

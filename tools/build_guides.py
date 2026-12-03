@@ -6,10 +6,10 @@ OUT = sys.argv[1]
 LOGO_SVG = '<svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><path d="M2 2h30v6a4 4 0 0 0 0 8v6H2v-6a4 4 0 0 0 0-8z" fill="#FFD84D" stroke="#17213A" stroke-width="2.2" stroke-linejoin="round"/><path d="M23 4v16" stroke="#17213A" stroke-width="2" stroke-dasharray="2.5 2.5"/></svg>'
 
 C = {
- "stake":  dict(name="Stake",  code="BONUSVAULT", copy="BONUSVAULT", url="https://stake.com/?c=BONUSVAULT", big="200%", offer="First deposit bonus", terms="40x wagering. Min. deposit $10. 18+."),
- "shuffle":dict(name="Shuffle",code="BONUSVAULT", copy="BONUSVAULT", url="https://shuffle.com?r=BONUSVAULT", big="200%", offer="First deposit match", terms="Min. deposit $100. 40x wagering on deposit + bonus. KYC level 1 first. 18+."),
- "gamdom": dict(name="Gamdom", code="DREAMBIG",   copy="dreambig",   url="https://gamdom.com/r/dreambig",   big="15% <small>rakeback</small>", offer="Instant rakeback for 7 days", terms="No wagering on rakeback. 18+."),
- "roobet": dict(name="Roobet", code="VAULRBONUS", copy="vaulrbonus", url="https://roobet.com/?ref=vaulrbonus", big="20% <small>cashback</small>", offer="Cashback on your first 7 days", terms="Up to $200/day, $1,400 total. No wagering. Varies by region. 18+."),
+ "stake":  dict(name="Stake",  code="BONUSVAULT", copy="BONUSVAULT", url="/go/stake", big="200%", offer="First deposit bonus", terms="New accounts. From $10. 40× wagering. 18+."),
+ "shuffle":dict(name="Shuffle",code="BONUSVAULT", copy="BONUSVAULT", url="/go/shuffle", big="200%", offer="First deposit match", terms="New accounts. From $100. 40× on deposit + bonus. KYC level 1 first. 18+."),
+ "gamdom": dict(name="Gamdom", code="dreambig",   copy="dreambig",   url="/go/gamdom",   big="15% <small>rakeback</small>", offer="Instant rakeback for 7 days", terms="New accounts. 15% rakeback for 7 days. No wagering. 18+."),
+ "roobet": dict(name="Roobet", code="vaulrbonus", copy="vaulrbonus", url="/go/roobet", big="20% <small>cashback</small>", offer="Cashback on your first 7 days", terms="New accounts. From $5. Max $200/day, $1,400 total. No wagering. 18+."),
 }
 
 def box(slug):
@@ -18,7 +18,7 @@ def box(slug):
   <div><div class="label" style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;font-weight:600">{c["name"]}</div>
     <div class="big">{c["big"]}</div><div class="offer-l">{c["offer"]}</div><div class="terms">{c["terms"]}</div></div>
   <div class="cta"><div class="code">Code <b>{c["code"]}</b><button class="copy" data-code="{c["copy"]}">COPY</button></div>
-    <a class="btn" href="{c["url"]}" target="_blank" rel="sponsored nofollow noopener">Claim {c["name"]} bonus</a>
+    <a class="btn go-copy" href="{c["url"]}" data-code="{c["copy"]}" data-name="{c["name"]}" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to {c["name"]}</a>
     <a href="../{slug}/" style="text-align:center;font-size:13px;text-decoration:none">Full {c["name"]} code guide</a></div>
 </div>'''
 
@@ -68,6 +68,7 @@ def page(slug, title, desc, h1, lead, body, faq, crumb):
 </div></footer>
 <div class="toast" id="toast">Code copied</div>
 <script>
+document.querySelectorAll('.go-copy').forEach(function(a){{a.addEventListener('click',function(){{var c=a.getAttribute('data-code'),n=a.getAttribute('data-name'),t=document.getElementById('toast');try{{navigator.clipboard.writeText(c)}}catch(e){{}}a.textContent='Code copied – continue to '+n;if(t){{t.textContent='Code '+c+' copied';t.classList.add('show');setTimeout(function(){{t.classList.remove('show')}},2200)}}}})}});
 document.querySelectorAll('.copy').forEach(function(b){{b.addEventListener('click',function(){{var code=b.getAttribute('data-code');var t=document.getElementById('toast');function done(){{t.textContent='Code '+code.toUpperCase()+' copied';t.classList.add('show');setTimeout(function(){{t.classList.remove('show')}},1600)}}try{{navigator.clipboard.writeText(code).then(done,done)}}catch(e){{done()}}}})}});
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "4934c7cfb1ab488e8a4f767b491674e8"}}'></script><!-- End Cloudflare Web Analytics -->

@@ -18,7 +18,7 @@
 <meta property="og:type" content="website">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://bonusvaultcodes.com/#website", "name": "BonusVault", "url": "https://bonusvaultcodes.com/", "publisher": {"@id": "https://bonusvaultcodes.com/#org"}, "inLanguage": "en"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://bonusvaultcodes.com/#org", "name": "BonusVault", "url": "https://bonusvaultcodes.com/", "logo": {"@type": "ImageObject", "url": "https://bonusvaultcodes.com/assets/logo.png", "width": 600, "height": 600}, "email": "contact@bonusvaultcodes.com", "description": "Independent comparison site for crypto casino and sportsbook bonus codes."}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I use a bonus code?", "acceptedAnswer": {"@type": "Answer", "text": "Click Claim on the casino you want. The code is usually added automatically. If not, copy it and paste it into the referral or promo field when you register. Codes normally can't be added after the account is created."}}, {"@type": "Question", "name": "What is rakeback?", "acceptedAnswer": {"@type": "Answer", "text": "Rakeback gives you back a share of the casino's edge on every bet, win or lose. Unlike a deposit bonus, it usually has no wagering requirement."}}, {"@type": "Question", "name": "What does a wagering requirement mean?", "acceptedAnswer": {"@type": "Answer", "text": "It's how many times you need to bet a bonus before you can withdraw it. 40x on a $100 bonus means $4,000 in bets."}}, {"@type": "Question", "name": "Do I need to verify my identity?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the casino. Some verify you before the bonus is credited, others only on request or before larger withdrawals."}}, {"@type": "Question", "name": "Why can't I see some casinos?", "acceptedAnswer": {"@type": "Answer", "text": "Casinos that don't accept players from your country are hidden. Using a VPN to get around this breaks the casinos' rules and can lead to closed accounts and lost winnings."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I use a bonus code?", "acceptedAnswer": {"@type": "Answer", "text": "Click \"Copy code & go\" on the casino you want. It copies the code and opens the casino, where the code is usually added automatically. If not, paste it into the referral or promo field when you register. Codes normally can't be added after the account is created."}}, {"@type": "Question", "name": "What is rakeback?", "acceptedAnswer": {"@type": "Answer", "text": "Rakeback gives you back a share of the casino's edge on every bet, win or lose. Unlike a deposit bonus, it usually has no wagering requirement."}}, {"@type": "Question", "name": "What does a wagering requirement mean?", "acceptedAnswer": {"@type": "Answer", "text": "It's how many times you need to bet a bonus before you can withdraw it. 40x on a $100 bonus means $4,000 in bets."}}, {"@type": "Question", "name": "Do I need to verify my identity?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the casino. Some verify you before the bonus is credited, others only on request or before larger withdrawals."}}, {"@type": "Question", "name": "Why can't I see some casinos?", "acceptedAnswer": {"@type": "Answer", "text": "Casinos that don't accept players from your country are hidden. Using a VPN to get around this breaks the casinos' rules and can lead to closed accounts and lost winnings."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Courier+Prime:wght@700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -52,6 +52,19 @@ nav a:hover{text-decoration:underline;text-underline-offset:4px}
 .hero p{font-size:18px;color:var(--muted);max-width:30em;margin-top:20px}
 .hero .go{display:inline-block;margin-top:26px;background:var(--ink);color:var(--white);text-decoration:none;font-weight:700;padding:14px 22px;border-radius:6px}
 .hero .go:hover{background:#24304F}
+.hoffers{margin-top:24px;max-width:440px}
+.hoffer{background:var(--ticket);border:2px solid var(--ink);border-radius:8px;padding:16px 18px;box-shadow:0 1px 0 var(--ticket-edge),0 14px 28px -18px rgba(23,33,58,.45)}
+.hoffer + .hoffer{display:none}
+.ho-top{display:flex;justify-content:space-between;align-items:center;font-size:13.5px;font-weight:700}
+.ho-top a{font-weight:600}
+.ho-offer{display:flex;align-items:flex-end;gap:12px;margin:6px 0 10px}
+.ho-offer b{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:64px;line-height:.85}
+.ho-offer span{font-weight:700;font-size:16px;line-height:1.2}
+.ho-offer small{display:block;font-weight:500;font-size:13px}
+.ho-code{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-size:13px;font-weight:600}
+.ho-code .code{flex:1}
+.ho-terms{font-size:12.5px!important;color:var(--ink)!important;margin-top:8px!important}
+.hero .go2{display:inline-block;margin-top:14px;font-weight:700;text-underline-offset:4px}
 
 .hero-tix{position:relative;height:370px}
 .htix{position:absolute;width:330px;height:150px;background:var(--ticket);border-radius:6px;display:grid;grid-template-columns:1fr 92px;box-shadow:0 1px 0 var(--ticket-edge),0 14px 28px -18px rgba(23,33,58,.45)}
@@ -154,7 +167,9 @@ footer p{max-width:52em;margin-top:8px}
 .toast.show{transform:translate(-50%,0)}
 
 @media (max-width:900px){
-  .hero{grid-template-columns:1fr;padding-top:40px;gap:30px}
+  .hero{grid-template-columns:1fr;padding-top:26px;gap:30px}
+  .hero-tix{display:none}
+  .hero p{font-size:16px;margin-top:12px}
   .hero-tix{height:370px;max-width:420px}
   nav a:not(.keep){display:none}
   .ticket{grid-template-columns:1fr}
@@ -193,13 +208,38 @@ footer p{max-width:52em;margin-top:8px}
     <div>
       <h1>Crypto casino bonus codes, checked and compared.</h1>
       <p>The welcome offers at Stake, Gamdom, Roobet and Shuffle side by side, with the wagering, minimum deposit and KYC rules that come with them.</p>
-      <a class="go" href="#codes">See the <span data-count>4</span> codes</a>
+      <div class="hoffers"><div class="hoffer" data-casino="stake">
+        <div class="ho-top"><span class="ho-tag">Top pick: Stake</span><a href="stake/">Score 8.3/10</a></div>
+        <div class="ho-offer"><b>200%</b><span>deposit bonus<small>First deposit, from $10</small></span></div>
+        <div class="ho-code"><span>Code</span><button class="code" data-code="BONUSVAULT" aria-label="Copy code BONUSVAULT"><span>BONUSVAULT</span><em>Copy</em></button></div>
+        <a class="claim go-copy" href="/go/stake" data-code="BONUSVAULT" data-name="Stake" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to Stake</a>
+        <p class="ho-terms">New accounts. From $10. 40× wagering. 18+.</p>
+      </div><div class="hoffer" data-casino="gamdom">
+        <div class="ho-top"><span class="ho-tag">Top pick: Gamdom</span><a href="gamdom/">Score 8.2/10</a></div>
+        <div class="ho-offer"><b>15%</b><span>rakeback<small>Instant, for your first 7 days</small></span></div>
+        <div class="ho-code"><span>Code</span><button class="code" data-code="dreambig" aria-label="Copy code dreambig"><span>dreambig</span><em>Copy</em></button></div>
+        <a class="claim go-copy" href="/go/gamdom" data-code="dreambig" data-name="Gamdom" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to Gamdom</a>
+        <p class="ho-terms">New accounts. 15% rakeback for 7 days. No wagering. 18+.</p>
+      </div><div class="hoffer" data-casino="roobet">
+        <div class="ho-top"><span class="ho-tag">Top pick: Roobet</span><a href="roobet/">Score 8.1/10</a></div>
+        <div class="ho-offer"><b>20%</b><span>cashback<small>On your first 7 days</small></span></div>
+        <div class="ho-code"><span>Code</span><button class="code" data-code="vaulrbonus" aria-label="Copy code vaulrbonus"><span>vaulrbonus</span><em>Copy</em></button></div>
+        <a class="claim go-copy" href="/go/roobet" data-code="vaulrbonus" data-name="Roobet" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to Roobet</a>
+        <p class="ho-terms">New accounts. From $5. Max $200/day, $1,400 total. No wagering. 18+.</p>
+      </div><div class="hoffer" data-casino="shuffle">
+        <div class="ho-top"><span class="ho-tag">Top pick: Shuffle</span><a href="shuffle/">Score 7.1/10</a></div>
+        <div class="ho-offer"><b>200%</b><span>deposit match<small>First deposit, from $100</small></span></div>
+        <div class="ho-code"><span>Code</span><button class="code" data-code="BONUSVAULT" aria-label="Copy code BONUSVAULT"><span>BONUSVAULT</span><em>Copy</em></button></div>
+        <a class="claim go-copy" href="/go/shuffle" data-code="BONUSVAULT" data-name="Shuffle" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to Shuffle</a>
+        <p class="ho-terms">New accounts. From $100. 40× on deposit + bonus. KYC level 1 first. 18+.</p>
+      </div></div>
+      <a class="go2" href="#codes">Compare all <span data-count>4</span> codes</a>
     </div>
     <div class="hero-tix" aria-hidden="true">
-      <div class="htix a" data-casino="gamdom"><div class="l"><b>15%</b><i>rakeback, no wagering</i><small>Gamdom</small></div><div class="r"><span>DREAMBIG</span></div></div>
+      <div class="htix a" data-casino="gamdom"><div class="l"><b>15%</b><i>rakeback, no wagering</i><small>Gamdom</small></div><div class="r"><span>dreambig</span></div></div>
       <div class="htix b" data-casino="stake"><div class="l"><b>200%</b><i>first deposit bonus</i><small>Stake</small></div><div class="r"><span>BONUSVAULT</span></div></div>
-      <div class="htix c" data-casino="roobet"><div class="l"><b>20%</b><i>cashback, 7 days</i><small>Roobet</small></div><div class="r"><span>VAULRBONUS</span></div></div>
-      <div class="stamp">Checked<br>Nov<br>2026</div>
+      <div class="htix c" data-casino="roobet"><div class="l"><b>20%</b><i>cashback, 7 days</i><small>Roobet</small></div><div class="r"><span>vaulrbonus</span></div></div>
+      <div class="stamp">Checked<br>Dec<br>2026</div>
     </div>
   </div>
 
@@ -229,12 +269,12 @@ footer p{max-width:52em;margin-top:8px}
       <span class="unit">deposit bonus<small>First deposit, from $10</small></span>
     </div>
     <dl class="facts"><div><dt>Wagering</dt><dd>40x</dd></div><div><dt>Min. deposit</dt><dd>$10</dd></div><div><dt>KYC</dt><dd>Level-based</dd></div></dl>
-    <p class="t-terms">40x wagering on the bonus. New accounts only. 18+. <a href="stake/">Full Stake guide</a></p>
+    <p class="t-terms">New accounts. From $10. 40× wagering. 18+. <a href="stake/">Full Stake guide</a></p>
   </div>
   <div class="t-stub">
     <span class="stub-label">Your code</span>
     <button class="code" data-code="BONUSVAULT" aria-label="Copy code BONUSVAULT"><span>BONUSVAULT</span><em>Copy</em></button>
-    <a class="claim" href="https://stake.com/?c=BONUSVAULT" target="_blank" rel="sponsored nofollow noopener">Claim at Stake</a>
+    <a class="claim go-copy" href="/go/stake" data-code="BONUSVAULT" data-name="Stake" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to Stake</a>
   </div>
 </article>
 <article class="ticket" data-casino="gamdom" data-tags="sports nowager esports">
@@ -251,12 +291,12 @@ footer p{max-width:52em;margin-top:8px}
       <span class="unit">rakeback<small>Instant, for your first 7 days</small></span>
     </div>
     <dl class="facts"><div><dt>Wagering</dt><dd>None</dd></div><div><dt>Lasts</dt><dd>7 days</dd></div><div><dt>KYC</dt><dd>On request</dd></div></dl>
-    <p class="t-terms">No wagering on rakeback. New accounts only. 18+. <a href="gamdom/">Full Gamdom guide</a></p>
+    <p class="t-terms">New accounts. 15% rakeback for 7 days. No wagering. 18+. <a href="gamdom/">Full Gamdom guide</a></p>
   </div>
   <div class="t-stub">
     <span class="stub-label">Your code</span>
-    <button class="code" data-code="dreambig" aria-label="Copy code DREAMBIG"><span>DREAMBIG</span><em>Copy</em></button>
-    <a class="claim" href="https://gamdom.com/r/dreambig" target="_blank" rel="sponsored nofollow noopener">Claim at Gamdom</a>
+    <button class="code" data-code="dreambig" aria-label="Copy code dreambig"><span>dreambig</span><em>Copy</em></button>
+    <a class="claim go-copy" href="/go/gamdom" data-code="dreambig" data-name="Gamdom" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to Gamdom</a>
   </div>
 </article>
 <article class="ticket" data-casino="roobet" data-tags="sports nowager lowdep">
@@ -273,12 +313,12 @@ footer p{max-width:52em;margin-top:8px}
       <span class="unit">cashback<small>On your first 7 days</small></span>
     </div>
     <dl class="facts"><div><dt>Wagering</dt><dd>None</dd></div><div><dt>Min. deposit</dt><dd>$5</dd></div><div><dt>KYC</dt><dd>On request</dd></div></dl>
-    <p class="t-terms">Up to $200/day, $1,400 total. Varies by region. 18+. <a href="roobet/">Full Roobet guide</a></p>
+    <p class="t-terms">New accounts. From $5. Max $200/day, $1,400 total. No wagering. 18+. <a href="roobet/">Full Roobet guide</a></p>
   </div>
   <div class="t-stub">
     <span class="stub-label">Your code</span>
-    <button class="code" data-code="vaulrbonus" aria-label="Copy code VAULRBONUS"><span>VAULRBONUS</span><em>Copy</em></button>
-    <a class="claim" href="https://roobet.com/?ref=vaulrbonus" target="_blank" rel="sponsored nofollow noopener">Claim at Roobet</a>
+    <button class="code" data-code="vaulrbonus" aria-label="Copy code vaulrbonus"><span>vaulrbonus</span><em>Copy</em></button>
+    <a class="claim go-copy" href="/go/roobet" data-code="vaulrbonus" data-name="Roobet" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to Roobet</a>
   </div>
 </article>
 <article class="ticket" data-casino="shuffle" data-tags="sports">
@@ -295,12 +335,12 @@ footer p{max-width:52em;margin-top:8px}
       <span class="unit">deposit match<small>First deposit, from $100</small></span>
     </div>
     <dl class="facts"><div><dt>Wagering</dt><dd>40x</dd></div><div><dt>Min. deposit</dt><dd>$100</dd></div><div><dt>KYC</dt><dd>Before bonus</dd></div></dl>
-    <p class="t-terms">40x on deposit + bonus. KYC level 1 first. 18+. <a href="shuffle/">Full Shuffle guide</a></p>
+    <p class="t-terms">New accounts. From $100. 40× on deposit + bonus. KYC level 1 first. 18+. <a href="shuffle/">Full Shuffle guide</a></p>
   </div>
   <div class="t-stub">
     <span class="stub-label">Your code</span>
     <button class="code" data-code="BONUSVAULT" aria-label="Copy code BONUSVAULT"><span>BONUSVAULT</span><em>Copy</em></button>
-    <a class="claim" href="https://shuffle.com?r=BONUSVAULT" target="_blank" rel="sponsored nofollow noopener">Claim at Shuffle</a>
+    <a class="claim go-copy" href="/go/shuffle" data-code="BONUSVAULT" data-name="Shuffle" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to Shuffle</a>
   </div>
 </article>
       </div>
@@ -312,7 +352,7 @@ footer p{max-width:52em;margin-top:8px}
       <h2>How to use a code</h2>
       <ol class="steps">
         <li><h3>Pick a casino</h3><p>Compare the offers above and choose the one that fits how you play.</p></li>
-        <li><h3>Sign up with the code</h3><p>"Claim" adds the code automatically. Otherwise paste it into the referral field – it can't be added after sign-up.</p></li>
+        <li><h3>Sign up with the code</h3><p>"Copy code &amp; go" copies the code and opens the casino. Paste it into the referral field if it isn't already filled in – it can't be added after sign-up.</p></li>
         <li><h3>Deposit and activate</h3><p>Make your first crypto deposit and switch on the welcome offer if the casino asks you to.</p></li>
       </ol>
     </div>
@@ -341,7 +381,7 @@ footer p{max-width:52em;margin-top:8px}
     <div class="wrap">
       <h2>Questions</h2>
       <div class="faq">
-        <details><summary>How do I use a bonus code?</summary><p>Click "Claim" on the casino you want. The code is usually added automatically. If not, copy it and paste it into the referral or promo field when you register. Codes normally can't be added after the account is created.</p></details>
+        <details><summary>How do I use a bonus code?</summary><p>Click "Copy code &amp; go" on the casino you want. It copies the code and opens the casino, where the code is usually added automatically. If not, paste it into the referral or promo field when you register. Codes normally can't be added after the account is created.</p></details>
         <details><summary>What is rakeback?</summary><p>Rakeback gives you back a share of the casino's edge on every bet, win or lose. Unlike a deposit bonus, it usually has no wagering requirement. Try the <a href="rakeback-calculator/">rakeback calculator</a>.</p></details>
         <details><summary>What does a wagering requirement mean?</summary><p>It's how many times you need to bet a bonus before you can withdraw it. 40x on a $100 bonus means $4,000 in bets. Work it out with the <a href="wagering-calculator/">wagering calculator</a>.</p></details>
         <details><summary>Do I need to verify my identity?</summary><p>It depends on the casino. Some verify you before the bonus is credited, others only on request or before larger withdrawals. See <a href="crypto-casino-kyc/">crypto casino KYC</a>.</p></details>
@@ -374,10 +414,11 @@ footer p{max-width:52em;margin-top:8px}
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
+document.querySelectorAll('.go-copy').forEach(function(a){a.addEventListener('click',function(){var c=a.getAttribute('data-code'),n=a.getAttribute('data-name'),t=document.getElementById('toast');try{navigator.clipboard.writeText(c)}catch(e){}a.textContent='Code copied – continue to '+n;if(t){t.textContent='Code '+c+' copied';t.classList.add('show');setTimeout(function(){t.classList.remove('show')},2200)}})});
 document.querySelectorAll('.code').forEach(function(b){
   b.addEventListener('click',function(){
     var code=b.getAttribute('data-code'), t=document.getElementById('toast');
-    function done(){b.classList.add('done');b.querySelector('em').textContent='Copied';t.textContent='Code '+code.toUpperCase()+' copied';t.classList.add('show');setTimeout(function(){t.classList.remove('show');b.classList.remove('done');b.querySelector('em').textContent='Copy'},1800)}
+    function done(){b.classList.add('done');b.querySelector('em').textContent='Copied';t.textContent='Code '+code+' copied';t.classList.add('show');setTimeout(function(){t.classList.remove('show');b.classList.remove('done');b.querySelector('em').textContent='Copy'},1800)}
     try{navigator.clipboard.writeText(code).then(done,done)}catch(e){done()}
   });
 });

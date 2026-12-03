@@ -51,9 +51,9 @@
 <p>If you don't have an account yet, use code BONUSVAULT when you sign up. Here's <a href="../where-to-enter-stake-promo-code/">where to enter the Stake promo code</a>.</p>
 <div class="box" data-casino="stake">
   <div><div class="label" style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;font-weight:600">Stake</div>
-    <div class="big">200%</div><div class="offer-l">First deposit bonus</div><div class="terms">40x wagering. Min. deposit $10. 18+.</div></div>
+    <div class="big">200%</div><div class="offer-l">First deposit bonus</div><div class="terms">New accounts. From $10. 40× wagering. 18+.</div></div>
   <div class="cta"><div class="code">Code <b>BONUSVAULT</b><button class="copy" data-code="BONUSVAULT">COPY</button></div>
-    <a class="btn" href="https://stake.com/?c=BONUSVAULT" target="_blank" rel="sponsored nofollow noopener">Claim Stake bonus</a>
+    <a class="btn go-copy" href="/go/stake" data-code="BONUSVAULT" data-name="Stake" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to Stake</a>
     <a href="../stake/" style="text-align:center;font-size:13px;text-decoration:none">Full Stake code guide</a></div>
 </div>
 <h2>FAQ</h2>
@@ -69,6 +69,7 @@
 </div></footer>
 <div class="toast" id="toast">Code copied</div>
 <script>
+document.querySelectorAll('.go-copy').forEach(function(a){a.addEventListener('click',function(){var c=a.getAttribute('data-code'),n=a.getAttribute('data-name'),t=document.getElementById('toast');try{navigator.clipboard.writeText(c)}catch(e){}a.textContent='Code copied – continue to '+n;if(t){t.textContent='Code '+c+' copied';t.classList.add('show');setTimeout(function(){t.classList.remove('show')},2200)}})});
 document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){var code=b.getAttribute('data-code');var t=document.getElementById('toast');function done(){t.textContent='Code '+code.toUpperCase()+' copied';t.classList.add('show');setTimeout(function(){t.classList.remove('show')},1600)}try{navigator.clipboard.writeText(code).then(done,done)}catch(e){done()}})});
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4934c7cfb1ab488e8a4f767b491674e8"}'></script><!-- End Cloudflare Web Analytics -->

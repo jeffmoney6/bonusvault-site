@@ -7,20 +7,20 @@ g = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "gui
 
 CASINOS = {
  "stake": dict(name="Stake", best="Best overall", big="200%", unit="deposit bonus", sub="First deposit, from $10",
-   terms="40x wagering on the bonus. New accounts only. 18+.", code="BONUSVAULT", copy="BONUSVAULT",
-   url="https://stake.com/?c=BONUSVAULT", facts=[("Wagering","40x"),("Min. deposit","$10"),("KYC","Level-based")],
+   terms="New accounts. From $10. 40× wagering. 18+.", code="BONUSVAULT", copy="BONUSVAULT",
+   url="/go/stake", facts=[("Wagering","40x"),("Min. deposit","$10"),("KYC","Level-based")],
    about="Huge sportsbook and casino in one account, 20+ coins.", tags="sports lowdep"),
  "gamdom": dict(name="Gamdom", best="Best rakeback", big="15%", unit="rakeback", sub="Instant, for your first 7 days",
-   terms="No wagering on rakeback. New accounts only. 18+.", code="DREAMBIG", copy="dreambig",
-   url="https://gamdom.com/r/dreambig", facts=[("Wagering","None"),("Lasts","7 days"),("KYC","On request")],
+   terms="New accounts. 15% rakeback for 7 days. No wagering. 18+.", code="dreambig", copy="dreambig",
+   url="/go/gamdom", facts=[("Wagering","None"),("Lasts","7 days"),("KYC","On request")],
    about="Strong on esports and CS2, running since 2016.", tags="sports nowager esports"),
  "roobet": dict(name="Roobet", best="Best cashback", big="20%", unit="cashback", sub="On your first 7 days",
-   terms="Up to $200/day, $1,400 total. Varies by region. 18+.", code="VAULRBONUS", copy="vaulrbonus",
-   url="https://roobet.com/?ref=vaulrbonus", facts=[("Wagering","None"),("Min. deposit","$5"),("KYC","On request")],
+   terms="New accounts. From $5. Max $200/day, $1,400 total. No wagering. 18+.", code="vaulrbonus", copy="vaulrbonus",
+   url="/go/roobet", facts=[("Wagering","None"),("Min. deposit","$5"),("KYC","On request")],
    about="Casino and sportsbook with weekly raffles.", tags="sports nowager lowdep"),
  "shuffle": dict(name="Shuffle", best="Biggest match", big="200%", unit="deposit match", sub="First deposit, from $100",
-   terms="40x on deposit + bonus. KYC level 1 first. 18+.", code="BONUSVAULT", copy="BONUSVAULT",
-   url="https://shuffle.com?r=BONUSVAULT", facts=[("Wagering","40x"),("Min. deposit","$100"),("KYC","Before bonus")],
+   terms="New accounts. From $100. 40× on deposit + bonus. KYC level 1 first. 18+.", code="BONUSVAULT", copy="BONUSVAULT",
+   url="/go/shuffle", facts=[("Wagering","40x"),("Min. deposit","$100"),("KYC","Before bonus")],
    about="Crypto-first casino and sportsbook, fast payouts.", tags="sports"),
 }
 
@@ -47,11 +47,27 @@ def ticket(rank, slug):
   <div class="t-stub">
     <span class="stub-label">Your code</span>
     <button class="code" data-code="{c["copy"]}" aria-label="Copy code {c["code"]}"><span>{c["code"]}</span><em>Copy</em></button>
-    <a class="claim" href="{c["url"]}" target="_blank" rel="sponsored nofollow noopener">Claim at {c["name"]}</a>
+    <a class="claim go-copy" href="{c["url"]}" data-code="{c["copy"]}" data-name="{c["name"]}" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to {c["name"]}</a>
   </div>
 </article>'''
 
 tickets = "".join(ticket(i + 1, s) for i, s in enumerate(ORDER))
+
+def hero_offer(slug):
+    c = CASINOS[slug]
+    return f'''<div class="hoffer" data-casino="{slug}">
+        <div class="ho-top"><span class="ho-tag">Top pick: {c["name"]}</span><a href="{slug}/">Score {total(slug)}/10</a></div>
+        <div class="ho-offer"><b>{c["big"]}</b><span>{c["unit"]}<small>{c["sub"]}</small></span></div>
+        <div class="ho-code"><span>Code</span><button class="code" data-code="{c["copy"]}" aria-label="Copy code {c["code"]}"><span>{c["code"]}</span><em>Copy</em></button></div>
+        <a class="claim go-copy" href="{c["url"]}" data-code="{c["copy"]}" data-name="{c["name"]}" target="_blank" rel="sponsored nofollow noopener">Copy code &amp; go to {c["name"]}</a>
+        <p class="ho-terms">{c["terms"]}</p>
+      </div>'''
+
+hero_offers = "".join(hero_offer(s) for s in ORDER)
+import sys as _s
+_s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from site_config import MONTH
+MON_SHORT, YEAR = MONTH.split()[0][:3], MONTH.split()[1]
 
 guide_links = "".join(
     f'<li{(" data-needs=%s" % chr(34)+g["needs"][k]+chr(34)) if k in g["needs"] else ""}><a href="{k}/">{t}</a></li>'
@@ -66,7 +82,7 @@ ANALYTICS = """<!-- Cloudflare Web Analytics --><script type='module' src='https
 
 
 _FAQ_HOME = [
- ("How do I use a bonus code?","Click Claim on the casino you want. The code is usually added automatically. If not, copy it and paste it into the referral or promo field when you register. Codes normally can't be added after the account is created."),
+ ("How do I use a bonus code?","Click \"Copy code & go\" on the casino you want. It copies the code and opens the casino, where the code is usually added automatically. If not, paste it into the referral or promo field when you register. Codes normally can't be added after the account is created."),
  ("What is rakeback?","Rakeback gives you back a share of the casino's edge on every bet, win or lose. Unlike a deposit bonus, it usually has no wagering requirement."),
  ("What does a wagering requirement mean?","It's how many times you need to bet a bonus before you can withdraw it. 40x on a $100 bonus means $4,000 in bets."),
  ("Do I need to verify my identity?","It depends on the casino. Some verify you before the bonus is credited, others only on request or before larger withdrawals."),
@@ -122,6 +138,19 @@ nav a:hover{{text-decoration:underline;text-underline-offset:4px}}
 .hero p{{font-size:18px;color:var(--muted);max-width:30em;margin-top:20px}}
 .hero .go{{display:inline-block;margin-top:26px;background:var(--ink);color:var(--white);text-decoration:none;font-weight:700;padding:14px 22px;border-radius:6px}}
 .hero .go:hover{{background:#24304F}}
+.hoffers{{margin-top:24px;max-width:440px}}
+.hoffer{{background:var(--ticket);border:2px solid var(--ink);border-radius:8px;padding:16px 18px;box-shadow:0 1px 0 var(--ticket-edge),0 14px 28px -18px rgba(23,33,58,.45)}}
+.hoffer + .hoffer{{display:none}}
+.ho-top{{display:flex;justify-content:space-between;align-items:center;font-size:13.5px;font-weight:700}}
+.ho-top a{{font-weight:600}}
+.ho-offer{{display:flex;align-items:flex-end;gap:12px;margin:6px 0 10px}}
+.ho-offer b{{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:64px;line-height:.85}}
+.ho-offer span{{font-weight:700;font-size:16px;line-height:1.2}}
+.ho-offer small{{display:block;font-weight:500;font-size:13px}}
+.ho-code{{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-size:13px;font-weight:600}}
+.ho-code .code{{flex:1}}
+.ho-terms{{font-size:12.5px!important;color:var(--ink)!important;margin-top:8px!important}}
+.hero .go2{{display:inline-block;margin-top:14px;font-weight:700;text-underline-offset:4px}}
 
 .hero-tix{{position:relative;height:370px}}
 .htix{{position:absolute;width:330px;height:150px;background:var(--ticket);border-radius:6px;display:grid;grid-template-columns:1fr 92px;box-shadow:0 1px 0 var(--ticket-edge),0 14px 28px -18px rgba(23,33,58,.45)}}
@@ -224,7 +253,9 @@ footer p{{max-width:52em;margin-top:8px}}
 .toast.show{{transform:translate(-50%,0)}}
 
 @media (max-width:900px){{
-  .hero{{grid-template-columns:1fr;padding-top:40px;gap:30px}}
+  .hero{{grid-template-columns:1fr;padding-top:26px;gap:30px}}
+  .hero-tix{{display:none}}
+  .hero p{{font-size:16px;margin-top:12px}}
   .hero-tix{{height:370px;max-width:420px}}
   nav a:not(.keep){{display:none}}
   .ticket{{grid-template-columns:1fr}}
@@ -263,13 +294,14 @@ footer p{{max-width:52em;margin-top:8px}}
     <div>
       <h1>Crypto casino bonus codes, checked and compared.</h1>
       <p>The welcome offers at Stake, Gamdom, Roobet and Shuffle side by side, with the wagering, minimum deposit and KYC rules that come with them.</p>
-      <a class="go" href="#codes">See the <span data-count>4</span> codes</a>
+      <div class="hoffers">{hero_offers}</div>
+      <a class="go2" href="#codes">Compare all <span data-count>4</span> codes</a>
     </div>
     <div class="hero-tix" aria-hidden="true">
-      <div class="htix a" data-casino="gamdom"><div class="l"><b>15%</b><i>rakeback, no wagering</i><small>Gamdom</small></div><div class="r"><span>DREAMBIG</span></div></div>
+      <div class="htix a" data-casino="gamdom"><div class="l"><b>15%</b><i>rakeback, no wagering</i><small>Gamdom</small></div><div class="r"><span>dreambig</span></div></div>
       <div class="htix b" data-casino="stake"><div class="l"><b>200%</b><i>first deposit bonus</i><small>Stake</small></div><div class="r"><span>BONUSVAULT</span></div></div>
-      <div class="htix c" data-casino="roobet"><div class="l"><b>20%</b><i>cashback, 7 days</i><small>Roobet</small></div><div class="r"><span>VAULRBONUS</span></div></div>
-      <div class="stamp">Checked<br>Nov<br>2026</div>
+      <div class="htix c" data-casino="roobet"><div class="l"><b>20%</b><i>cashback, 7 days</i><small>Roobet</small></div><div class="r"><span>vaulrbonus</span></div></div>
+      <div class="stamp">Checked<br>{MON_SHORT}<br>{YEAR}</div>
     </div>
   </div>
 
@@ -294,7 +326,7 @@ footer p{{max-width:52em;margin-top:8px}}
       <h2>How to use a code</h2>
       <ol class="steps">
         <li><h3>Pick a casino</h3><p>Compare the offers above and choose the one that fits how you play.</p></li>
-        <li><h3>Sign up with the code</h3><p>"Claim" adds the code automatically. Otherwise paste it into the referral field – it can't be added after sign-up.</p></li>
+        <li><h3>Sign up with the code</h3><p>"Copy code &amp; go" copies the code and opens the casino. Paste it into the referral field if it isn't already filled in – it can't be added after sign-up.</p></li>
         <li><h3>Deposit and activate</h3><p>Make your first crypto deposit and switch on the welcome offer if the casino asks you to.</p></li>
       </ol>
     </div>
@@ -323,7 +355,7 @@ footer p{{max-width:52em;margin-top:8px}}
     <div class="wrap">
       <h2>Questions</h2>
       <div class="faq">
-        <details><summary>How do I use a bonus code?</summary><p>Click "Claim" on the casino you want. The code is usually added automatically. If not, copy it and paste it into the referral or promo field when you register. Codes normally can't be added after the account is created.</p></details>
+        <details><summary>How do I use a bonus code?</summary><p>Click "Copy code &amp; go" on the casino you want. It copies the code and opens the casino, where the code is usually added automatically. If not, paste it into the referral or promo field when you register. Codes normally can't be added after the account is created.</p></details>
         <details><summary>What is rakeback?</summary><p>Rakeback gives you back a share of the casino's edge on every bet, win or lose. Unlike a deposit bonus, it usually has no wagering requirement. Try the <a href="rakeback-calculator/">rakeback calculator</a>.</p></details>
         <details><summary>What does a wagering requirement mean?</summary><p>It's how many times you need to bet a bonus before you can withdraw it. 40x on a $100 bonus means $4,000 in bets. Work it out with the <a href="wagering-calculator/">wagering calculator</a>.</p></details>
         <details><summary>Do I need to verify my identity?</summary><p>It depends on the casino. Some verify you before the bonus is credited, others only on request or before larger withdrawals. See <a href="crypto-casino-kyc/">crypto casino KYC</a>.</p></details>
@@ -356,10 +388,11 @@ footer p{{max-width:52em;margin-top:8px}}
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
+document.querySelectorAll('.go-copy').forEach(function(a){{a.addEventListener('click',function(){{var c=a.getAttribute('data-code'),n=a.getAttribute('data-name'),t=document.getElementById('toast');try{{navigator.clipboard.writeText(c)}}catch(e){{}}a.textContent='Code copied – continue to '+n;if(t){{t.textContent='Code '+c+' copied';t.classList.add('show');setTimeout(function(){{t.classList.remove('show')}},2200)}}}})}});
 document.querySelectorAll('.code').forEach(function(b){{
   b.addEventListener('click',function(){{
     var code=b.getAttribute('data-code'), t=document.getElementById('toast');
-    function done(){{b.classList.add('done');b.querySelector('em').textContent='Copied';t.textContent='Code '+code.toUpperCase()+' copied';t.classList.add('show');setTimeout(function(){{t.classList.remove('show');b.classList.remove('done');b.querySelector('em').textContent='Copy'}},1800)}}
+    function done(){{b.classList.add('done');b.querySelector('em').textContent='Copied';t.textContent='Code '+code+' copied';t.classList.add('show');setTimeout(function(){{t.classList.remove('show');b.classList.remove('done');b.querySelector('em').textContent='Copy'}},1800)}}
     try{{navigator.clipboard.writeText(code).then(done,done)}}catch(e){{done()}}
   }});
 }});
