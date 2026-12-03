@@ -1,39 +1,39 @@
 {
  "/": {
   "date": "2026-12-03",
-  "hash": "7885ef6fc92d80f6623ff12545277ace849d29c5029c2dfd03c10aaf85462a87"
+  "hash": "369fc03bd5ae7ae2bf30141813b2fdb880ea4a45cf13442090cc97feac467a7e"
  },
  "/about/": {
   "date": "2026-12-03",
-  "hash": "fce19f427a60fce9c529a82599323dbf8f82ae45566608457a686962c5db9fa3"
+  "hash": "2b337472670a3df920983a4865afd2106e423cec1b718b3f7ddc3b0a66f44686"
  },
  "/affiliate-disclosure/": {
   "date": "2026-12-03",
-  "hash": "d6b7f6e5652215b0b380d110e0a4ffea9156352f553064456b7d5db1c19d51c0"
+  "hash": "b12f3be02c5d3270f0b49b0e933ced003ad44974ea36037594beb7074b07dca4"
  },
  "/best-crypto-casino-high-rollers/": {
   "date": "2026-12-03",
-  "hash": "6d74e797eae7ea85c215c264b943c7828ffc6cac77326781878a39e3c24884a7"
+  "hash": "0d92239190710930413720dc633722d9d2ea052fa51441cffc911acda19f36a8"
  },
  "/best-crypto-for-casino-deposits/": {
   "date": "2026-12-03",
-  "hash": "6adfc7083f3e08d426004e98c8bc86a6c77edca8e5ed09d12c6e63586e272fba"
+  "hash": "b6ca2bdc4ca23f305c40d8c482e2aba0cbaf68a168b48ceb19366ff765de72e2"
  },
  "/best-crypto-sportsbooks/": {
   "date": "2026-12-03",
-  "hash": "19f93d6d471fa1c8516c91c8fdf0e5e1667f8ab68c526018fe8ba981120843be"
+  "hash": "ec1877368d367c89714526f974c306f4c5878e9ec14995d301f5177426663f1e"
  },
  "/contact/": {
   "date": "2026-12-03",
-  "hash": "5ccea8b567484c07ec51094e2f9dd58b32a5843d019c59dd5dff245f72801d45"
+  "hash": "b20fde1a35d4584eba213f3fb75a38d54d0effabccc9d13b46602ded8ca584b3"
  },
  "/crypto-casino-kyc/": {
   "date": "2026-12-03",
-  "hash": "5185d87eaf1b30e7b95844b8d2623fe7f87615fa247090177fe6a7a219626208"
+  "hash": "f15e055a0979748b18a5b263d82bcd086860f80b58d492c506b8e6ffc83ebaf2"
  },
  "/cs2-esports-betting-crypto/": {
   "date": "2026-12-03",
-  "hash": "5016dbcef8e3ecf8811c51d5648ba33b1096ef71ff4a4e02cce781bcd4a2bece"
+  "hash": "a1c47a2584af60a619d4ad58f1668b9ee77eb3a5b80b91185cfdf26ce4f0e984"
  },
  "/gamdom/": {
   "date": "2026-12-03",
@@ -41,35 +41,47 @@
  },
  "/house-edge-explained/": {
   "date": "2026-12-03",
-  "hash": "0e305134e8cc1155ccec8dd1ba0f799ad7cecb6b83fa34f1945cb30865388957"
+  "hash": "1a2fb5d0de315f5776a4b203e17eaac19538be5125ff25a2734b96caa69fa725"
+ },
+ "/how-to-claim-gamdom-bonus/": {
+  "date": "2026-12-03",
+  "hash": "67845ca967975bbc26749d8c9c167855409c07ac964548014069e6c58d84f88d"
+ },
+ "/how-to-claim-roobet-bonus/": {
+  "date": "2026-12-03",
+  "hash": "ab468c7c7b136e69408c3cf366102f384298c55d758f6f43c4941c0fce0c7c25"
+ },
+ "/how-to-claim-shuffle-bonus/": {
+  "date": "2026-12-03",
+  "hash": "5292ecee4acebc18f54dc074d445384661d22e0220b183262ff2b37422a05b3c"
  },
  "/how-to-deposit-crypto-casino/": {
   "date": "2026-12-03",
-  "hash": "b26159ac4d025381ca1f15e8f91f215775a4be0989db1c20ac155c01a4a30814"
+  "hash": "43cc59747b112ed6733f8c1ec98bd95fcc3b90bfd76a7dd1fe9e9e158346fbe4"
  },
  "/how-we-rate/": {
   "date": "2026-12-03",
-  "hash": "ab332738b25d05cd4a178ac08dcacf1e88cf2340ee2a9a8da65349be278fb1fe"
+  "hash": "177dce99e9c00b0a2fa2d408d8dd11eb147e61e6ef96d676150fc512adc1d558"
  },
  "/no-wagering-casino-bonuses/": {
   "date": "2026-12-03",
-  "hash": "088515a1cf2ee0ecc98a35261e4373d0f2fb4af9a917ccae1bf9e91776baa615"
+  "hash": "7f406f2c80594278c63232d96bd9c1e60238a04724fb7bd05cde33188f3e15e0"
  },
  "/privacy-policy/": {
   "date": "2026-12-03",
-  "hash": "e537bad0c65b59a04adc84d9115f7bb13d8d1836a9579323c5ccc2164c4c983c"
+  "hash": "7244bcfc341e22e054abaa09bbdda97bda621f8177dee61f7c7f6655bad4b71c"
  },
  "/rakeback-calculator/": {
   "date": "2026-12-03",
-  "hash": "4f6de534cbb80c7418742b2d9767266d8e455ae977b438b31b68651dcbc709dc"
+  "hash": "840f325821dbaf4f9df34f46fbfb28d6ac7ac6d5dfd887173803b38ca2aaa0fa"
  },
  "/rakeback-explained/": {
   "date": "2026-12-03",
-  "hash": "eb1d79b2a2d9cb3842eec02cf30df010f9262fd7f8f6c0f903b58605492d5812"
+  "hash": "627d801d7e23e47431ab51bce36fabb63ae84db494041ab9141dfbcede213dae"
  },
  "/responsible-gambling/": {
   "date": "2026-12-03",
-  "hash": "a82b7def709a17efa8ba55e51a7231fe3cd59762eba24eeaf4f64a40f3873744"
+  "hash": "62197ea67801d375f4b7fd2514c21cb65b665d1cbb28597f1edaa0ced19bc2b4"
  },
  "/roobet/": {
   "date": "2026-12-03",
@@ -77,27 +89,27 @@
  },
  "/shuffle/": {
   "date": "2026-12-03",
-  "hash": "96053a5a1f63ef9b8436796624c7755c5a733af0eb39dcbfdb6b141327cdf7e0"
+  "hash": "ffc4fc824805302ea41e6278d3f37caa0341d36245b1c926ca10fee7c17d60bd"
  },
  "/sports-betting-bonuses/": {
   "date": "2026-12-03",
-  "hash": "5ead242b00429ef4379afa53d8ca613ffbbf8e52aeda9393683f7c5d7bcc1729"
+  "hash": "9dd63d851423841ef25e4f5cf2a82b01f63ecf5532aa5c50ca7d3c7a22339e02"
  },
  "/stake-promo-code-existing-users/": {
   "date": "2026-12-03",
-  "hash": "dfcd16506e828662ff0171c4e172de1cfcd0cf15af0069d1f993fc2e4aaa6789"
+  "hash": "5fd3717fd436e200c8a024d0405b0cb83d4bb8d5e486b06eb29c304fb377cb30"
  },
  "/stake-vs-roobet/": {
   "date": "2026-12-03",
-  "hash": "be9acf4798a1928aa433df1dc4cf40dfb2ece51dcc42f9fc548070826b2234e7"
+  "hash": "f9eb7b64da84b2fbf9205887d6b5f77b50aac1dc251f88d31ad71da53a2c28ce"
  },
  "/stake-vs-shuffle/": {
   "date": "2026-12-03",
-  "hash": "e6c78844090dc7e800696f3c6266704f0f463719a2c52257ea7f36dc94112a7f"
+  "hash": "18483052d9531d00f349071c80be39445b425da178d3d71e0bdb0eec7a5ba0c7"
  },
  "/stake-weekly-bonus-calculator/": {
   "date": "2026-12-03",
-  "hash": "7cafd9d6a61f47ec89cca97fb8339f2d16e5340193abb28fce6e126da847873b"
+  "hash": "b3be0a3557e42eca419f78601543654fa645bfc4402efd081680def33dabb99d"
  },
  "/stake/": {
   "date": "2026-12-03",
@@ -105,10 +117,10 @@
  },
  "/wagering-calculator/": {
   "date": "2026-12-03",
-  "hash": "47ed5eca73ff0b9d8041e7ff72a9231bf57aea9cf9fff8bbac761c748de15498"
+  "hash": "73ff75511bf82ad9174d163896bc229b3f66ee695c1342607d9840060c62c4c6"
  },
  "/where-to-enter-stake-promo-code/": {
   "date": "2026-12-03",
-  "hash": "612c9a21b859679a387d26dfc00e1e7b3b340394cfdfaced710f7d69db58c62a"
+  "hash": "495438bc7b92d113be90edc0583d8901639f8ca8d6c2f87434c3823db89848b6"
  }
 }

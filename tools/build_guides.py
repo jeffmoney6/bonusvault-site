@@ -242,6 +242,7 @@ GUIDES["crypto-casino-kyc"] = dict(
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"new_guides.py")).read())
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"stake_pages.py")).read())
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"highroller_page.py")).read())
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"claim_pages.py")).read())
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"trust_pages.py")).read())
 
 GUIDE_TITLES = {

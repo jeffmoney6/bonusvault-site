@@ -27,7 +27,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True
     if 'rel="icon"' not in t: head_add.append('<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">')
     if 'og:url' not in t: head_add.append(f'<meta property="og:url" content="{BASE}{path}">')
     if 'og:image' not in t:
-        name = "home" if path == "/" else (rel if os.path.exists(os.path.join(ROOT, "assets", "og", rel + ".png")) else ("stake" if rel.startswith(("stake-weekly", "stake-promo", "where-to-enter-stake")) else "default"))
+        name = "home" if path == "/" else (rel if os.path.exists(os.path.join(ROOT, "assets", "og", rel + ".png")) else next((c for c in ("stake", "gamdom", "roobet", "shuffle") if c in rel.split("-")), "default"))
         alt = ALTS.get(name, ALTS.get("default", "BonusVault")).replace('"', "&quot;")
         img = f"{BASE}/assets/og/{name}.png"
         head_add.append(f'<meta property="og:image" content="{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="{alt}">')

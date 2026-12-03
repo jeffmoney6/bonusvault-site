@@ -36,7 +36,7 @@ const GO = {
   gamdom: "https://gamdom.com/r/dreambig",
   roobet: "https://roobet.com/?ref=vaulrbonus"
 };
-const GUIDE_NEEDS = {"stake-vs-roobet": ["stake", "roobet"], "stake-vs-shuffle": ["stake", "shuffle"], "no-wagering-casino-bonuses": ["gamdom", "roobet"], "rakeback-explained": ["gamdom"], "cs2-esports-betting-crypto": ["gamdom", "stake"], "stake-weekly-bonus-calculator": ["stake"], "stake-promo-code-existing-users": ["stake"], "where-to-enter-stake-promo-code": ["stake"]};
+const GUIDE_NEEDS = {"stake-vs-roobet": ["stake", "roobet"], "stake-vs-shuffle": ["stake", "shuffle"], "no-wagering-casino-bonuses": ["gamdom", "roobet"], "rakeback-explained": ["gamdom"], "cs2-esports-betting-crypto": ["gamdom", "stake"], "stake-weekly-bonus-calculator": ["stake"], "stake-promo-code-existing-users": ["stake"], "where-to-enter-stake-promo-code": ["stake"], "how-to-claim-gamdom-bonus": ["gamdom"], "how-to-claim-roobet-bonus": ["roobet"], "how-to-claim-shuffle-bonus": ["shuffle"]};
 
 const BLOCK_PAGE = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
