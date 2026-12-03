@@ -92,7 +92,7 @@ rows = trow(["Sportsbook","Best for","Welcome offer","Code"], head=True) + \
   trow(["Gamdom","Esports &amp; CS2","15% rakeback, 7 days","DREAMBIG"],"gamdom") + \
   trow(["Roobet","Large live &amp; esports book","No sports welcome bonus","VAULRBONUS"],"roobet")
 GUIDES["best-crypto-sportsbooks"] = dict(
- title="Best Crypto Sportsbooks ({{MONTH}}) – Bonuses &amp; Codes Compared",
+ title="Best Crypto Sportsbooks ({{MONTH}}) – Bonus Codes &amp; Welcome Offers",
  desc="Compare the best crypto sportsbooks: Stake, Shuffle, Gamdom and Roobet. Welcome offers, promo codes, KYC and what each one is best for – updated {{MONTH}}.",
  h1="Best <em>crypto sportsbooks</em> in 2026", crumb="Best crypto sportsbooks",
  lead="Want to bet on football, tennis or esports with crypto? These are the crypto sportsbooks we compare, what each one does best, and the codes that unlock their welcome offers. For the bonuses alone, see <a href=\"../sports-betting-bonuses/\">sports betting bonuses</a>.",
@@ -152,13 +152,17 @@ rows = trow(["","Stake","Roobet"], head=True) + \
  trow(["Sportsbook","Yes","Yes"]) + \
  trow(["KYC","Level-based","On request"])
 GUIDES["stake-vs-roobet"] = dict(
- title="Stake vs Roobet (2026) – Which Crypto Casino Is Better?",
- desc="Stake vs Roobet compared: welcome bonuses, wagering, minimum deposit, KYC and sportsbook. Find out which crypto casino suits you – updated {{MONTH}}.",
+ title="Stake vs Roobet ({{MONTH}}) – Bonus, Games &amp; Rakeback Compared",
+ desc="Stake vs Roobet: 200% deposit bonus vs 20% no-wagering cashback, number of games, rakeback, VIP and sportsbook. Side-by-side table plus codes BONUSVAULT and VAULRBONUS.",
  h1="Stake vs <em>Roobet</em>", crumb="Stake vs Roobet",
  lead="Stake and Roobet are two of the best-known crypto casinos, but their welcome offers work very differently. Here's a side-by-side comparison to help you pick.",
  body=CMP_CSS + f"""<h2>Side-by-side</h2><table class="cmp">{rows}</table>
 <h2>Welcome offer</h2>
 <p>Stake gives a 200% match on your first deposit – a much bigger starting balance – but the bonus has 40x wagering. Roobet instead returns 20% of your losses as cashback during your first 7 days, with no wagering, capped at $200 per day and $1,400 in total.</p>
+<h2>Number of games</h2>
+<p>Roobet has the bigger game library. Independent reviews in 2026 list Roobet at 5,000+ games and Stake at around 3,000–3,500. Stake makes up for it with a larger range of in-house Originals such as Crash, Mines, Plinko, Dice and Limbo. If slot variety matters most, Roobet has the edge; if you mostly play Originals or bet on sports, Stake does.</p>
+<h2>Rakeback and VIP</h2>
+<p>Signing up at Stake with a welcome code activates rakeback from day one, and Stake's VIP program adds weekly and monthly bonuses from Bronze ($10,000 wagered). Roobet rewards regular play through RooWards. For high-volume players Stake's VIP ladder is the deeper of the two – see our <a href="../best-crypto-casino-high-rollers/">high roller comparison</a> and <a href="../stake-weekly-bonus-calculator/">Stake weekly bonus calculator</a>.</p>
 <h2>Sportsbook and casino</h2>
 <p>Both sites combine a casino and a sportsbook in one account. Stake is known for one of the biggest sportsbooks in crypto, while Roobet adds regular raffles and its RooWards rewards program.</p>
 <h2>Verdict</h2>
@@ -166,6 +170,7 @@ GUIDES["stake-vs-roobet"] = dict(
 {box("stake")}{box("roobet")}""",
  faq=[("Is Stake or Roobet better?","Stake offers a bigger deposit bonus and a very large sportsbook. Roobet offers no-wagering cashback and a lower minimum deposit. The better choice depends on how you play."),
       ("Which has the better welcome bonus, Stake or Roobet?","Stake's 200% match is larger but has 40x wagering. Roobet's 20% cashback is smaller but has no wagering."),
+      ("Does Roobet have more games than Stake?","Yes. Reviews in 2026 list Roobet at 5,000+ games and Stake at around 3,000–3,500, while Stake has more in-house Originals."),
       ("Can I use both Stake and Roobet?","Yes, if both are available in your country you can open an account at each and claim both welcome offers.")])
 
 # 4 Stake vs Shuffle
@@ -194,8 +199,8 @@ GUIDES["stake-vs-shuffle"] = dict(
 
 # 5 Rakeback explained
 GUIDES["rakeback-explained"] = dict(
- title="What Is Rakeback? Crypto Casino Rakeback Explained (2026)",
- desc="What is rakeback at crypto casinos, how is it calculated, and how is it different from cashback? Simple guide with examples and the best rakeback offer – 2026.",
+ title="What Is Rakeback? Crypto Casino Rakeback Explained + Best Offers ({{MONTH}})",
+ desc="What is rakeback at crypto casinos, how is it calculated and how is it different from cashback? Examples, a free rakeback calculator and the best rakeback offers, including 15% with no wagering.",
  h1="What is <em>rakeback</em>?", crumb="Rakeback explained",
  lead="Rakeback is one of the most common rewards at crypto casinos. Here's what it is, how it's calculated and how it compares with cashback and deposit bonuses.",
  body=f"""<h2>Rakeback in one sentence</h2>
@@ -235,6 +240,7 @@ GUIDES["crypto-casino-kyc"] = dict(
 
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"new_guides.py")).read())
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"stake_pages.py")).read())
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"highroller_page.py")).read())
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"trust_pages.py")).read())
 
 GUIDE_TITLES = {

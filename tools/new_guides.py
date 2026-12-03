@@ -213,7 +213,7 @@ _sb_rows = trow(["Sportsbook","Sports welcome offer","Wagering","Good to know","
   trow(["<a href=\"../roobet/\">Roobet</a>","No dedicated sports welcome bonus","–","Sportsbook promos are mostly bet insurance and odds boosts.","VAULRBONUS"],"roobet")
 
 GUIDES["sports-betting-bonuses"] = dict(
- title="Crypto Sports Betting Bonuses (2026) – Sportsbook Welcome Offers Compared",
+ title="Crypto Sportsbook Bonus Codes ({{MONTH}}) – Bitcoin Sports Welcome Offers",
  desc="Compare crypto sportsbook welcome bonuses: Stake 200% sports bonus, Gamdom 15% rakeback on sports bets, Shuffle's sports match and Roobet. Wagering, odds rules and codes.",
  h1="Crypto sports betting <em>bonuses</em>", crumb="Sports betting bonuses",
  lead="Not every crypto casino has a real welcome offer for sports bettors. Here's what Stake, Gamdom, Shuffle and Roobet actually give you when you sign up to bet on sports – and the rules that decide whether the bonus is worth it.",

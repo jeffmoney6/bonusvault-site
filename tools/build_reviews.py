@@ -201,8 +201,8 @@ CASINOS = [
  dict(
   slug="roobet", name="Roobet", code="VAULRBONUS", copy="vaulrbonus",
   url="https://roobet.com/?ref=vaulrbonus",
-  title="Roobet Promo Code VAULRBONUS ({{MONTH}}) – 20% Cashback",
-  desc="Roobet promo code VAULRBONUS: new players get 20% cashback over their first 7 days. How to claim, limits, KYC and FAQ – updated {{MONTH}}.",
+  title="Roobet Promo Code ({{MONTH}}): VAULRBONUS – 20% Cashback, No Wagering",
+  desc="Roobet promo code VAULRBONUS gives new players 20% cashback for 7 days with no wagering. Plus: is there a Roobet no deposit code or a code for existing users? Honest answers and FAQ.",
   h1='Roobet Promo Code: <em>VAULRBONUS</em>',
   lead="Sign up at Roobet with the promo code <b>VAULRBONUS</b> and collect 20% cashback during your first 7 days. Below: how to claim it, the limits, and what else Roobet offers new players.",
   big='20% <small>cashback</small>', offer="Cashback on your first 7 days", terms="Offer varies by region. Daily and total caps apply. New accounts only. 18+.",
@@ -220,7 +220,9 @@ CASINOS = [
        ("How does the Roobet welcome bonus work?","New players get 20% cashback during their first 7 days, up to $200 per day and $1,400 in total."),
        ("Is there wagering on Roobet cashback?","No. The welcome cashback comes without a wagering requirement."),
        ("What is the minimum deposit at Roobet?","The welcome cashback can be activated with a deposit from $5."),
-       ("Does Roobet require KYC?","Roobet can ask for verification, typically before withdrawals or to confirm eligibility for promotions.")],
+       ("Does Roobet require KYC?","Roobet can ask for verification, typically before withdrawals or to confirm eligibility for promotions."),
+       ("Is there a Roobet no deposit promo code?","Roobet's welcome offer is cashback on what you play during your first 7 days, so it needs a deposit. Be careful with sites promising a no-deposit code – Roobet doesn't run one as a standard offer."),
+       ("Is there a Roobet promo code for existing users?","No. Welcome codes like VAULRBONUS are for new accounts. Existing players are rewarded through RooWards, weekly raffles and Roobet's own promotions.")],
  ),
 ]
 
